@@ -38,6 +38,10 @@ def main():
 |---|---:|---:|---:|---:|
 {rows}
 
+![Precision Recall F1](artifacts/evaluation/baseline_20261206/percentage_scores.png)
+
+![Per-class F1](artifacts/evaluation/baseline_20261206/per_class_F1.png)
+
 F1 با تطبیق تشخیصی greedy و IoU=0.50 محاسبه شده است. آستانه‌های confidence فقط از validation قبلی انتخاب شده‌اند: SMAW=0.45 و LoHi=0.25. AP با `pycocotools` رسمی است؛ این دو تعریف متفاوت‌اند. Accuracy کلاسه‌بندی برای فضای کادرهای true-negative تعریف مشخصی ندارد. این درصدها **درصد کیفیت جوش نیستند**.
 
 ## شروع سریع

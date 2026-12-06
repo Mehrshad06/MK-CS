@@ -1,7 +1,7 @@
 اجرای نوت‌بوک، ادامهٔ آموزش و استفاده از مدل
 ===========================================
 
-محل پروژه: C:\0Me\AliMK
+محل پروژه: C:\0Me\MK-CS
 محیط آماده‌سازی/EDA: .venv
 محیط GPU و مدل: .venv-train
 این دو محیط جدا هستند. برای نوت‌بوک‌های 06 و 07 از Python داخل .venv-train استفاده کنید.
@@ -9,7 +9,7 @@
 در VS Code یا محیط نوت‌بوک:
 1. پوشهٔ پروژه را باز کنید.
 2. برای آموزش، notebooks/06_safe_baseline_training.ipynb را باز کنید.
-3. در انتخاب Kernel، فایل C:\0Me\AliMK\.venv-train\Scripts\python.exe را انتخاب کنید.
+3. در انتخاب Kernel، فایل C:\0Me\MK-CS\.venv-train\Scripts\python.exe را انتخاب کنید.
 4. سلول‌ها را به ترتیب اجرا کنید. آموزش کامل‌شده دوباره شروع نمی‌شود؛ فایل completed.json بررسی می‌شود.
 5. اگر فقط نتیجه و پیش‌بینی می‌خواهید، notebooks/07_evaluation_and_inference.ipynb را باز کنید.
 6. سلول پایانیِ «استفاده روی عکس جدید» را با مسیر واقعی عکس و دامنهٔ smaw یا lohi اجرا کنید.
@@ -48,8 +48,8 @@ Jupyter برای ارتباط محلی kernel به TCP روی 127.0.0.1 نیاز
 استفادهٔ برنامه‌ای پس از تکمیل آموزش/ارزیابی:
 from pathlib import Path
 from weldlab.inference import predict_weld
-result = predict_weld(Path(r"C:\0Me\AliMK"), r"C:\path\new_weld.jpg", cohort="smaw")
-result.save(filename=r"C:\0Me\AliMK\artifacts\new_weld_prediction.jpg")
+result = predict_weld(Path(r"C:\0Me\MK-CS"), r"C:\path\new_weld.jpg", cohort="smaw")
+result.save(filename=r"C:\0Me\MK-CS\artifacts\new_weld_prediction.jpg")
 print(result.boxes.data.cpu())
 
 هر سطر boxes شامل x1,y1,x2,y2,confidence,class_id است.
