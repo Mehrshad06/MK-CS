@@ -24,7 +24,7 @@
   "notebooks/07_evaluation_and_inference.ipynb": "5247e6982a310b9759496bc0bc5794a63de42f5dcfbc8a0a53e041fdb7ea6163",
   "notebooks/08_percentage_detection_scores.ipynb": "9513fa6af47a1389486584b04f9027bf22b1e0ef1bf21e2a8a656e51633eb6bc",
   "scripts/build_scores_notebook.py": "749e39f67a8ae30256c67f5ee3d0fce510afc09188d5dee1eeacedab85fbc417",
-  "scripts/build_section_readmes.py": "494745de7ae50bf3ce369815dc196349c92c9b4585029cdffb7ad998ab653aa3",
-  "scripts/prepare_publication.py": "031caab463f13863af3bc088a57fe36449f8ecb0225c2344d75f5cfaddb27089",
+  "scripts/build_section_readmes.py": "a1ad5b19eaa4c57659f9c9112ba3d50b438d0519b689bb546fce98852a99b165",
+  "scripts/prepare_publication.py": "4554b7ffd9198c94a070b4831c72e7513d93f9f3a3dfc43946ca14de52489188",
   "scripts/restore_metadata.py": "e0fd11fe099a699e635b1df6eea0544e8fcb86ae9e1d14215d3e3f169c8fd9b8"
 }

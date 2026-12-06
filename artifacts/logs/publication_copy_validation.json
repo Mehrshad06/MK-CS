@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "metadata_restore": "all checksums matched",
+  "frozen_manifest": "matched",
+  "frozen_code": "matched",
+  "runtime_env_not_published": true,
+  "raw_photos_not_published": true,
+  "unit_tests": "passed",
+  "executed_clone_notebook": true,
+  "bundled_checkpoint_inference": true,
+  "clone_notebook_errors": 0
+}

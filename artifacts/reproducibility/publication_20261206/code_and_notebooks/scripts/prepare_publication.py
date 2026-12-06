@@ -14,7 +14,10 @@ def main():
     folder = ROOT / "data/published_metadata"
     folder.mkdir(exist_ok=True)
     records, excluded = [], []
-    for path in sorted((ROOT / "data").rglob("*")):
+    candidates = list((ROOT / "data").rglob("*")) + list(
+        (ROOT / "artifacts/evaluation").rglob("*")
+    )
+    for path in sorted(candidates):
         if not path.is_file() or "published_metadata" in path.parts:
             continue
         relative = path.relative_to(ROOT).as_posix()
