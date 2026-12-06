@@ -1,0 +1,86 @@
+{
+  "release": "v2",
+  "frozen_date": "2026-12-06",
+  "manifest_sha256": "d8f27c6f8f40351ff6e305a15bda1133c9c0ee510247d83beccfe7454ebfc9d9",
+  "requirements_lock_sha256": "943a3400fdf231baee6fc7a4fbbf1f503f8c49283ec66800900df6dbf74a450c",
+  "input_lineage": [
+    {
+      "path": "data/manifests/unified_manifest.jsonl",
+      "sha256": "64003815f5dc594ed23eb6d5bd83bc9d9cf554df2e89b251db639354de949209"
+    },
+    {
+      "path": "data/manifests/hwd_inventory.jsonl",
+      "sha256": "e65634864f2da47082d5b096a82a36d26d95d42b7bab78da62524061082e82ab"
+    }
+  ],
+  "code_sha256": {
+    "src/weldlab/__init__.py": "5f6d98788e0abd96766c4ca64ba4f6dd73cb9d9eb129b1836f67fbeedac39c90",
+    "src/weldlab/annotations.py": "1956d2f0db6b147fc7d8e01787d4320a34dbcdffb0ea2e76d47e60ad11c0662f",
+    "src/weldlab/cli.py": "f130b102b0db7db5f14163e98916b1e71ad74761dbe3d4918144a3cae3f07dc2",
+    "src/weldlab/curation.py": "7be686ed5c49248ffee2a93adfd0a3ca8104e943f560f27930730fab24dfcfd5",
+    "src/weldlab/database.py": "fc4b89afe82795187a131dc92e305fdd93c839be44e9178525d7c7cc9a084245",
+    "src/weldlab/evaluation.py": "e0bb97fa4f1347bd05afc1c86c5d6cbb1a9bed767ebb69484ed35c825490d492",
+    "src/weldlab/experiments.py": "b8453379719de1dc73a1c7c728613c9a222570ce1a50abd763c1a677a520b32b",
+    "src/weldlab/export.py": "94fa3ef4f33220dd24ad16137ad6de33efcaf0bca90d9b4148f3aa6b5c8b2a1c",
+    "src/weldlab/grouping.py": "0b79914c420e289d5268ba181785af2fc70436be7fe277cc8e395cbd77586f52",
+    "src/weldlab/io.py": "75a92b2b30aa68bba215bde845f23e93f16df063cab9a508d7bb3beecbb3858e",
+    "src/weldlab/plots.py": "c4462983568f59eeae9e440ddabfa94c26922d6fe5845fd7268687fb8334b267",
+    "src/weldlab/quality.py": "17691acbcedb77fd36ecbcc14ceb97668efb2c105b1555346361a4bfdd264b9f",
+    "src/weldlab/splitting.py": "1a136d99963a671af36e74026635fb6ba9decc893a0326b23485df7687590ed5",
+    "scripts/benchmark_checkpoint.py": "43bb3962f644e1595205eccc2ebad18aab218eb6e256a40e267bd3f9728867d2",
+    "scripts/build_documentation.py": "19d8d4e7880ac35e6769a998c61f0b984213746478e5fe503ca3fa8b6e4b16e8",
+    "scripts/build_hwd_views.py": "4855a51dec0cd72858f55cabe273409049f560257b8de3dd647a3e69bcd67a23",
+    "scripts/build_notebooks.py": "67710f6f4b7ae041af28700be4fce0f08ade472ee6447e56aaa5d1e8029a1f01",
+    "scripts/download_hwd.py": "578a3c9956f1d79bd6c497891f7a1c3716fd8322b1c1f4e1323e2e9354583b25",
+    "scripts/evaluate_detector.py": "2e852150fe0576003648eaa2fb2899653bb05f1e6ae47e116b154e581a58d1fa",
+    "scripts/freeze_release.py": "21aee184005792796c7d2f85aed1013515bceeb1ccf065e3e823d0fc8caf0030",
+    "scripts/import_hwd.py": "272a463f0d0ac7032e080d5085b081c67c4e0ba578e3420478a7d43f1d3cd472",
+    "scripts/train_detector.py": "ff424ad64c41770920f7fe49184b4de76e089491d2817587c3c586cb47c5eec6",
+    "tests/test_annotations.py": "a463357dc6d13ae9504b2a0fbaa9e430af2498fbb37bbd7bd2825818898bbc47",
+    "tests/test_evaluation.py": "ccd42112e46b21dff17b018df018122886f7172701ac9c5e218ca2300e260851",
+    "tests/test_grouping.py": "d6dbbe4b91940e14f0aad9037dce46e0add4a39a49c103a57e2905eb2d9ac36c",
+    "tests/test_release.py": "ac15519817fe6dc80fc07debb2b39faca5adc3c1ca29ddcfff16369a4ffda7bf",
+    "tests/test_splitting.py": "42fb23b91ac67fa425b34047feb8ef9b150f53ef1f2f359390de9b2e991790c6"
+  },
+  "tests": {
+    "tests": 18,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "notebooks": [
+    {
+      "path": "notebooks/00_scope_and_literature.ipynb",
+      "executed_code_cells": 3,
+      "error_outputs": 0
+    },
+    {
+      "path": "notebooks/01_inventory_and_data_quality.ipynb",
+      "executed_code_cells": 5,
+      "error_outputs": 0
+    },
+    {
+      "path": "notebooks/02_grouping_and_frozen_splits.ipynb",
+      "executed_code_cells": 4,
+      "error_outputs": 0
+    },
+    {
+      "path": "notebooks/03_exploratory_analysis.ipynb",
+      "executed_code_cells": 5,
+      "error_outputs": 0
+    },
+    {
+      "path": "notebooks/04_database_and_training_exports.ipynb",
+      "executed_code_cells": 4,
+      "error_outputs": 0
+    },
+    {
+      "path": "notebooks/05_experiment_design_and_real_evaluation.ipynb",
+      "executed_code_cells": 4,
+      "error_outputs": 0
+    }
+  ],
+  "publication_ready_external_test": false,
+  "model_trained": false,
+  "scope": "Reviewed internal grouped detection benchmark; new source/label/split changes require a new release. Unknown physical specimen identities remain explicit."
+}

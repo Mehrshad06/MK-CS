@@ -1,0 +1,30 @@
+راهنمای اجرای پروژه
+همه مسیرها نسبت به C:\0Me\AliMK هستند. محیط آماده: .venv\Scripts\python.exe
+ابتدا START_HERE.html و سپس notebooks/00_scope_and_literature.ipynb تا05 خوانده شوند.
+
+نوت‌بوک‌ها توضیح، کد فراخوانی، جدول و خروجی واقعی دارند. منطق اصلی در src/weldlab است تا همان کد در نوت‌بوک، CLI و تست استفاده شود و نسخه‌های تکراری ناسازگار ساخته نشوند.
+src/weldlab/annotations.py: سیاست اصلاح مرز و تبدیل YOLO.
+grouping.py و splitting.py: گروه‌بندی منبع، اتصال hash aliases و تقسیم ثابت.
+curation.py: manifest نسخه‌دار و صف بازبینی.
+quality.py: سلامت/هش تصویر، آمار تصویری و کاندید شباهت؛ امتیاز کیفیت جوش نیست.
+database.py: SQLite نرمال با کلید خارجی و اعتبارسنجی.
+export.py: خروجی YOLO/COCO با کنترل هندسه، کلاس و split.
+plots.py: نمودارهای داده واقعی و PR واقعی پس از پیش‌بینی.
+evaluation.py: COCO metrics و group bootstrap.
+experiments.py: اتصال هر۱۴منبع به تصمیم‌ها و تنظیم آزمایش‌ها.
+
+بازسازی پایه از فایل‌های محلی موجود:
+.\.venv\Scripts\python.exe -m weldlab.cli all --root . --release v2
+اجرای تست:
+.\.venv\Scripts\python.exe -m pytest tests -q
+قالب و بررسی کد:
+.\.venv\Scripts\python.exe -m ruff check src scripts tests --select F
+بازسازی و اجرای نوت‌بوک‌ها:
+.\.venv\Scripts\python.exe scripts/build_notebooks.py
+ساخت گزارش فارسی پس از نوت‌بوک‌ها:
+.\.venv\Scripts\python.exe scripts/build_documentation.py
+
+برای محیط جدید، Python3.12 و requirements-lock.txt استفاده شود؛ سپس pip install --no-deps -e . . این lock محیط داده/EDA/ارزیابی است، نه محیط GPU training. نوت‌بوک‌ها kernel پروژه را مشخص می‌کنند؛ در VSCode/Jupyter مفسر .venv انتخاب شود.
+پارامترهای آموزش در configs/baseline_*.yaml و modern_*.yaml هستند. train_detector.py فریم‌ورک اختیاری آموزش می‌خواهد و صرف بازکردن نوت‌بوک یا اجرای pipeline داده، آموزش را شروع نمی‌کند. evaluate_detector.py فقط checkpoint واقعی را ارزیابی می‌کند.
+اگر منبع/برچسب/تقسیم عوض شد، نسخه جدید با --release v3 بسازید؛ داده منبع و بنچمارک frozen موجود را بازنویسی نکنید.
+اسکریپت‌های work/ مربوط به فاز گردآوری قبلی‌اند؛ مسیر جاری بازتولید، پکیج src/weldlab و scripts است.

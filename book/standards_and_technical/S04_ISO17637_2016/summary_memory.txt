@@ -1,0 +1,2 @@
+ISO17637:2016: visual testing of fusion-welded metallic joints (also preparation). Visual testing is distinct from acceptance limits and internal NDT. Official scope reviewed; full text not obtained. https://www.iso.org/standard/67259.html
+Accessed2026-12-06; downloaded-status in metadata.json.

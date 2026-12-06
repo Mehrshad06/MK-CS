@@ -1,0 +1,146 @@
+[
+  {
+    "figure": "01_inventory",
+    "title": "What was actually collected",
+    "interpretation": "Counts retain auxiliary section/mask data; augmented tiles are not independent welded parts.",
+    "data_release": "v1",
+    "png": "artifacts/figures/01_inventory.png",
+    "pdf": "artifacts/figures/01_inventory.pdf",
+    "svg": "artifacts/figures/01_inventory.svg"
+  },
+  {
+    "figure": "02_class_balance",
+    "title": "Class imbalance in the benchmark subset",
+    "interpretation": "Source vocabularies remain separate: LoHi discontinuity is not relabelled crack.",
+    "data_release": "v1",
+    "png": "artifacts/figures/02_class_balance.png",
+    "pdf": "artifacts/figures/02_class_balance.pdf",
+    "svg": "artifacts/figures/02_class_balance.svg"
+  },
+  {
+    "figure": "03_source_dimensions",
+    "title": "Resolution and geometry vary substantially",
+    "interpretation": "These are the actual cropped image dimensions, not the original camera sensor specifications.",
+    "data_release": "v1",
+    "png": "artifacts/figures/03_source_dimensions.png",
+    "pdf": "artifacts/figures/03_source_dimensions.pdf",
+    "svg": "artifacts/figures/03_source_dimensions.svg"
+  },
+  {
+    "figure": "04_target_scale",
+    "title": "Small defects need resolution-aware evaluation",
+    "interpretation": "Normalized area and actual source pixels explain why upsampling alone cannot restore missing details.",
+    "data_release": "v1",
+    "png": "artifacts/figures/04_target_scale.png",
+    "pdf": "artifacts/figures/04_target_scale.pdf",
+    "svg": "artifacts/figures/04_target_scale.svg"
+  },
+  {
+    "figure": "05_label_cooccurrence",
+    "title": "Images can contain several defect classes",
+    "interpretation": "Diagonal cells count images containing a class; off-diagonal cells count image-level co-occurrence.",
+    "data_release": "v1",
+    "png": "artifacts/figures/05_label_cooccurrence.png",
+    "pdf": "artifacts/figures/05_label_cooccurrence.pdf",
+    "svg": "artifacts/figures/05_label_cooccurrence.svg"
+  },
+  {
+    "figure": "06_target_positions",
+    "title": "Target-position bias is visible in the labels",
+    "interpretation": "Centered industrial crops and tiled phone images create different spatial priors; this is not model attention.",
+    "data_release": "v1",
+    "png": "artifacts/figures/06_target_positions.png",
+    "pdf": "artifacts/figures/06_target_positions.pdf",
+    "svg": "artifacts/figures/06_target_positions.svg"
+  },
+  {
+    "figure": "07_lighting",
+    "title": "Lighting and contrast are domain diagnostics",
+    "interpretation": "Measurements use thumbnails up to512px; values are not physical weld-quality scores or rejection thresholds.",
+    "data_release": "v1",
+    "png": "artifacts/figures/07_lighting.png",
+    "pdf": "artifacts/figures/07_lighting.pdf",
+    "svg": "artifacts/figures/07_lighting.svg"
+  },
+  {
+    "figure": "08_focus_diagnostic",
+    "title": "Texture and focus vary across collections",
+    "interpretation": "A focus proxy is affected by texture, resizing and magnification; no automatic weld rejection uses this statistic.",
+    "data_release": "v1",
+    "png": "artifacts/figures/08_focus_diagnostic.png",
+    "pdf": "artifacts/figures/08_focus_diagnostic.pdf",
+    "svg": "artifacts/figures/08_focus_diagnostic.svg"
+  },
+  {
+    "figure": "09_new_partitions",
+    "title": "Image counts and independent grouping evidence differ",
+    "interpretation": "SMAW blocks are71 reconstructed photo identities; LoHi blocks are conservative filename acquisition proxies.",
+    "data_release": "v1",
+    "png": "artifacts/figures/09_new_partitions.png",
+    "pdf": "artifacts/figures/09_new_partitions.pdf",
+    "svg": "artifacts/figures/09_new_partitions.svg"
+  },
+  {
+    "figure": "10_leakage_audit",
+    "title": "Published split leakage was detected and avoided",
+    "interpretation": "Zero exact-hash/group overlap is verified for the new split; unknown specimen and perceptual-neighbor dependencies still need review.",
+    "data_release": "v1",
+    "png": "artifacts/figures/10_leakage_audit.png",
+    "pdf": "artifacts/figures/10_leakage_audit.pdf",
+    "svg": "artifacts/figures/10_leakage_audit.svg"
+  },
+  {
+    "figure": "11_annotation_repairs",
+    "title": "Every annotation edit has an audit trail",
+    "interpretation": "725 subpixel boundary clips are mechanical rounding repairs; the invalid LoHi annotation/image is quarantined.",
+    "data_release": "v1",
+    "png": "artifacts/figures/11_annotation_repairs.png",
+    "pdf": "artifacts/figures/11_annotation_repairs.pdf",
+    "svg": "artifacts/figures/11_annotation_repairs.svg"
+  },
+  {
+    "figure": "12_effective_sample_units",
+    "title": "Thousands of images do not mean thousands of welds",
+    "interpretation": "Source-photo groups—not augmented tiles—determine partitioning and bootstrap resampling.",
+    "data_release": "v1",
+    "png": "artifacts/figures/12_effective_sample_units.png",
+    "pdf": "artifacts/figures/12_effective_sample_units.pdf",
+    "svg": "artifacts/figures/12_effective_sample_units.svg"
+  },
+  {
+    "figure": "13_metadata_coverage",
+    "title": "Unknown information remains explicitly unknown",
+    "interpretation": "Grouping evidence does not establish physical specimen identity; no material grade is inferred from appearance.",
+    "data_release": "v1",
+    "png": "artifacts/figures/13_metadata_coverage.png",
+    "pdf": "artifacts/figures/13_metadata_coverage.pdf",
+    "svg": "artifacts/figures/13_metadata_coverage.svg"
+  },
+  {
+    "figure": "14_group_class_coverage",
+    "title": "Class coverage is checked at the grouping level",
+    "interpretation": "Class balance by object count alone can hide a defect class concentrated in a single capture group.",
+    "data_release": "v1",
+    "png": "artifacts/figures/14_group_class_coverage.png",
+    "pdf": "artifacts/figures/14_group_class_coverage.pdf",
+    "svg": "artifacts/figures/14_group_class_coverage.svg"
+  },
+  {
+    "figure": "15_annotation_examples",
+    "title": "Curated ground truth examples, not model predictions",
+    "interpretation": "Untouched source pixels with derived in-bounds box overlays. Class names remain in the manifest and COCO exports.",
+    "data_release": "v1",
+    "png": "artifacts/figures/15_annotation_examples.png",
+    "pdf": "artifacts/figures/15_annotation_examples.pdf",
+    "svg": "artifacts/figures/15_annotation_examples.svg"
+  },
+  {
+    "figure": "16_similarity_review",
+    "title": "Perceptual similarity candidates need human review",
+    "interpretation": "Similar metal texture can trigger a false duplicate match. These pairs were not automatically merged or relabelled.",
+    "data_release": "v1",
+    "png": "artifacts/figures/16_similarity_review.png",
+    "pdf": "artifacts/figures/16_similarity_review.pdf",
+    "svg": "artifacts/figures/16_similarity_review.svg"
+  }
+]

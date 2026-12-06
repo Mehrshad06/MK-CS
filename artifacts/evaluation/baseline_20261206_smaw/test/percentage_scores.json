@@ -1,0 +1,43 @@
+{
+  "micro": {
+    "TP": 72,
+    "FP": 32,
+    "FN": 82,
+    "precision_percent": 69.23076923076923,
+    "recall_percent": 46.75324675324675,
+    "F1_percent": 55.81395348837209
+  },
+  "per_class": {
+    "slag inclusion": {
+      "TP": 18,
+      "FP": 17,
+      "FN": 16,
+      "precision_percent": 51.42857142857142,
+      "recall_percent": 52.94117647058824,
+      "F1_percent": 52.17391304347826
+    },
+    "spatter": {
+      "TP": 46,
+      "FP": 12,
+      "FN": 34,
+      "precision_percent": 79.3103448275862,
+      "recall_percent": 57.49999999999999,
+      "F1_percent": 66.66666666666666
+    },
+    "undercut": {
+      "TP": 8,
+      "FP": 3,
+      "FN": 32,
+      "precision_percent": 72.72727272727273,
+      "recall_percent": 20.0,
+      "F1_percent": 31.372549019607842
+    }
+  },
+  "macro_F1_percent": 50.07104290991759,
+  "confidence": 0.45,
+  "iou_threshold": 0.5,
+  "accuracy": null,
+  "accuracy_reason": "Object detection has no defined count of true-negative boxes",
+  "matching": "Cached class-agnostic greedy IoU matching; wrong class counts as both FP and FN",
+  "zero_division": 0
+}

@@ -1,0 +1,4 @@
+Current version: data/curated/v2/weld_catalog.sqlite and manifest.jsonl
+START_HERE.html is the main project guide.
+The root data/weld_catalog.sqlite and data/manifests/unified_manifest.jsonl are retained legacy phase1 references. HWD was added as a separate supplemental input; use curated/v2 for the complete current inventory.
+Class/material view hardlinks are browsing aids only; use the manifest/export lists for training.

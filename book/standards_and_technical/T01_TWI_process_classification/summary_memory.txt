@@ -1,0 +1,2 @@
+TWI process taxonomy supports differentiating arc, gas, beam and other joining families, and separating selection criteria (material, geometry, requirements) from process names. Historical page cites2010 ISO edition; current nomenclature source isISO4063:2023. Common arc IDs111/114/121/125/131/135/136/141/15. Other project variants need further specialist verification before fine-grained training.
+Accessed2026-12-06; downloaded-status in metadata.json.

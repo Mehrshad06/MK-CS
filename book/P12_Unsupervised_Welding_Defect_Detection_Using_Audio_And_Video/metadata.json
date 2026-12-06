@@ -1,0 +1,43 @@
+{
+  "id": "P12",
+  "year": 2024,
+  "doi": "10.48550/arXiv.2409.02290",
+  "title": "Unsupervised Welding Defect Detection Using Audio And Video",
+  "journal": "arXiv preprint",
+  "url": "https://arxiv.org/abs/2409.02290",
+  "pdf": [
+    "https://arxiv.org/pdf/2409.02290"
+  ],
+  "folder": "book\\P12_Unsupervised_Welding_Defect_Detection_Using_Audio_And_Video",
+  "accessed": "2026-12-06",
+  "page_status": {
+    "status": "existing",
+    "path": "C:\\0Me\\AliMK\\book\\P12_Unsupervised_Welding_Defect_Detection_Using_Audio_And_Video\\publisher_page.html",
+    "bytes": 41201
+  },
+  "pdf_attempts": [
+    {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P12_Unsupervised_Welding_Defect_Detection_Using_Audio_And_Video\\article.pdf",
+      "bytes": 1436792
+    }
+  ],
+  "page_count": 21,
+  "text_extracted": true,
+  "metadata_status": "unavailable",
+  "read_status": "selected full-text methods/results/limitations reviewed",
+  "quartile_status": "unverified; do not infer Q1 from impact factor",
+  "pdf_downloaded": true,
+  "quartile": {
+    "system": "JCR JIF quartile",
+    "data_year": 2024,
+    "release": "June 2025",
+    "category": "preprint",
+    "value": "not_applicable",
+    "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+    "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+  },
+  "sha256": "b7c0cfae7777b9bd82c8e2c63313c3d0bd0fc48dfa16308d955818af7b8e1054",
+  "needs_access_action": false,
+  "downloaded_pdf_source_url": "https://arxiv.org/pdf/2409.02290"
+}

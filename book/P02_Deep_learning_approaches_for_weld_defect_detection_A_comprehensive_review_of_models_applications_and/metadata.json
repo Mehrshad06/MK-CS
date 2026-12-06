@@ -1,0 +1,41 @@
+{
+  "id": "P02",
+  "year": 2026,
+  "doi": "10.1016/j.cie.2025.111725",
+  "title": "Deep learning approaches for weld defect detection: A comprehensive review of models, applications, and future directions",
+  "journal": "Computers & Industrial Engineering",
+  "url": "https://www.sciencedirect.com/science/article/pii/S036083522500871X",
+  "pdf": [
+    "https://www.sciencedirect.com/science/article/pii/S036083522500871X/pdfft"
+  ],
+  "folder": "book\\P02_Deep_learning_approaches_for_weld_defect_detection_A_comprehensive_review_of_models_applications_and",
+  "accessed": "2026-12-06",
+  "page_status": {
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "url": "https://www.sciencedirect.com/science/article/pii/S036083522500871X"
+  },
+  "pdf_attempts": [
+    {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://www.sciencedirect.com/science/article/pii/S036083522500871X/pdfft"
+    }
+  ],
+  "metadata_status": "existing",
+  "read_status": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+  "quartile_status": "unverified; do not infer Q1 from impact factor",
+  "pdf_downloaded": false,
+  "quartile": {
+    "system": "JCR JIF quartile",
+    "data_year": 2024,
+    "release": "June 2025",
+    "category": "ENGINEERING, INDUSTRIAL",
+    "value": "Q1",
+    "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+    "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+  },
+  "page_count": null,
+  "sha256": null,
+  "needs_access_action": true
+}

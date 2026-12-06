@@ -1,0 +1,156 @@
+[
+  {
+    "paper_id": "P01",
+    "title": "A review of algorithms for surface defect detection in welds based on machine learning",
+    "doi": "10.1016/j.eswa.2025.130188",
+    "pdf_downloaded": false,
+    "reading_scope": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+    "topic": "Task definition and surface inspection",
+    "project_application": "Separate detection/segmentation/classification; keep imaging modalities separate",
+    "limitation": "Abstract/metadata only; full review unavailable",
+    "memory_note": "book/P01_A_review_of_algorithms_for_surface_defect_detection_in_welds_based_on_machine_learning/summary_memory.txt"
+  },
+  {
+    "paper_id": "P02",
+    "title": "Deep learning approaches for weld defect detection: A comprehensive review of models, applications, and future directions",
+    "doi": "10.1016/j.cie.2025.111725",
+    "pdf_downloaded": false,
+    "reading_scope": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+    "topic": "Comparable evaluation",
+    "project_application": "Same frozen partitions, metrics, seeds and compute budget for each architecture",
+    "limitation": "Abstract/metadata only; no unseen numerical claims",
+    "memory_note": "book/P02_Deep_learning_approaches_for_weld_defect_detection_A_comprehensive_review_of_models_applications_and/summary_memory.txt"
+  },
+  {
+    "paper_id": "P03",
+    "title": "Application of convolutional neural networks for surface discontinuities detection in shielded metal arc welding process",
+    "doi": "10.3389/frobt.2025.1632417",
+    "pdf_downloaded": true,
+    "reading_scope": "selected full-text methods/results/limitations reviewed",
+    "topic": "Generalization gap",
+    "project_application": "Source-photo grouping, independent holdout, class recall and domain tests",
+    "limitation": "Validation94% versus test24% mAP50; not our expected accuracy",
+    "memory_note": "book/P03_Application_of_convolutional_neural_networks_for_surface_discontinuities_detection_in_shielded_metal/summary_memory.txt"
+  },
+  {
+    "paper_id": "P04",
+    "title": "Research on surface defect detection algorithm of pipeline weld based on YOLOv7",
+    "doi": "10.1038/s41598-024-52451-3",
+    "pdf_downloaded": true,
+    "reading_scope": "selected full-text methods/results/limitations reviewed",
+    "topic": "Small targets and spatial attention",
+    "project_application": "Single-module multiscale/attention ablation after strong baseline",
+    "limitation": "Pipeline-specific source dataset unavailable",
+    "memory_note": "book/P04_Research_on_surface_defect_detection_algorithm_of_pipeline_weld_based_on_YOLOv7/summary_memory.txt"
+  },
+  {
+    "paper_id": "P05",
+    "title": "Welding defect detection with image processing on a custom small dataset: A comparative study",
+    "doi": "10.1049/cim2.70005",
+    "pdf_downloaded": true,
+    "reading_scope": "selected full-text methods/results/limitations reviewed",
+    "topic": "Small-data methodology",
+    "project_application": "Class imbalance analysis and repeated seeds; cross-sections kept auxiliary",
+    "limitation": "Prepared etched sections differ from surface phone pictures",
+    "memory_note": "book/P05_Welding_defect_detection_with_image_processing_on_a_custom_small_dataset_A_comparative_study/summary_memory.txt"
+  },
+  {
+    "paper_id": "P06",
+    "title": "LoHi-WELD: A Novel Industrial Dataset for Weld Defect Detection and Classification, a Deep Learning Study, and Future Perspectives",
+    "doi": "10.1109/ACCESS.2024.3407019",
+    "pdf_downloaded": false,
+    "reading_scope": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+    "topic": "Industrial MAG benchmark",
+    "project_application": "LoHi source vocabulary and resolution domains retained; block-held-out tests",
+    "limitation": "Full journal PDF unavailable; author repository/data inspected",
+    "memory_note": "book/P06_LoHi_WELD_A_Novel_Industrial_Dataset_for_Weld_Defect_Detection_and_Classification_a_Deep_Learning_St/summary_memory.txt"
+  },
+  {
+    "paper_id": "P07",
+    "title": "A high-resolution annotated image dataset for detection of surface-level defects in Shielded Metal Arc Welding (SMAW)",
+    "doi": "10.1016/j.dib.2026.113408",
+    "pdf_downloaded": false,
+    "reading_scope": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+    "topic": "SMAW phone acquisition",
+    "project_application": "Reconstruct71 source-photo groups; baseline uses448 processed originals",
+    "limitation": "Full paper unavailable; dataset card and complete public files inspected",
+    "memory_note": "book/P07_A_high_resolution_annotated_image_dataset_for_detection_of_surface_level_defects_in_Shielded_Metal_A/summary_memory.txt"
+  },
+  {
+    "paper_id": "P08",
+    "title": "Semi-supervised transfer learning-based automatic weld defect detection and visual inspection",
+    "doi": "10.1016/j.engstruct.2023.116580",
+    "pdf_downloaded": false,
+    "reading_scope": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+    "topic": "Semi-supervised segmentation",
+    "project_application": "Future segmentation branch after mask semantics/licence resolution",
+    "limitation": "Mask class meanings and reuse rights unresolved; abstract only",
+    "memory_note": "book/P08_Semi_supervised_transfer_learning_based_automatic_weld_defect_detection_and_visual_inspection/summary_memory.txt"
+  },
+  {
+    "paper_id": "P09",
+    "title": "DEIM-SFA: A Multi-Module Enhanced Model for Accurate Detection of Weld Surface Defects",
+    "doi": "10.3390/s25206314",
+    "pdf_downloaded": true,
+    "reading_scope": "selected full-text methods/results/limitations reviewed",
+    "topic": "Multiscale fusion",
+    "project_application": "One-factor ablation of feature fusion, with params/latency and paired CIs",
+    "limitation": "Mixed good/bad and defect labels are not a universal quality standard",
+    "memory_note": "book/P09_DEIM_SFA_A_Multi_Module_Enhanced_Model_for_Accurate_Detection_of_Weld_Surface_Defects/summary_memory.txt"
+  },
+  {
+    "paper_id": "P10",
+    "title": "CAEFRER-YOLO11: An Adaptive Feature Refinement-Based Hybrid Model and Dataset for Weld Defect Detection",
+    "doi": "10.3390/ma19214534",
+    "pdf_downloaded": true,
+    "reading_scope": "selected full-text methods/results/limitations reviewed",
+    "topic": "Hybrid detector and mixed sources",
+    "project_application": "RT-DETR comparator; track upstream overlap and class granularity",
+    "limitation": "HWD retrieved:9831 archived boxes versus7560 reported in paper; coarse labels and upstream provenance need reconciliation",
+    "memory_note": "book/P10_CAEFRER_YOLO11_An_Adaptive_Feature_Refinement_Based_Hybrid_Model_and_Dataset_for_Weld_Defect_Detecti/summary_memory.txt"
+  },
+  {
+    "paper_id": "P11",
+    "title": "Surface defect inspection of industrial products with object detection deep networks: a systematic review",
+    "doi": "10.1007/s10462-024-10956-3",
+    "pdf_downloaded": true,
+    "reading_scope": "selected full-text methods/results/limitations reviewed",
+    "topic": "Deployment trade-offs",
+    "project_application": "Measure mAP50:95, class AP, latency/VRAM, label-size performance",
+    "limitation": "Broad industrial surface review; not a new weld dataset",
+    "memory_note": "book/P11_Surface_defect_inspection_of_industrial_products_with_object_detection_deep_networks_a_systematic_re/summary_memory.txt"
+  },
+  {
+    "paper_id": "P12",
+    "title": "Unsupervised Welding Defect Detection Using Audio And Video",
+    "doi": "10.48550/arXiv.2409.02290",
+    "pdf_downloaded": true,
+    "reading_scope": "selected full-text methods/results/limitations reviewed",
+    "topic": "Multimodal anomaly detection",
+    "project_application": "Future audio/video branch, separate run-level grouping",
+    "limitation": "During-weld signals; no present defect-free reference cohort",
+    "memory_note": "book/P12_Unsupervised_Welding_Defect_Detection_Using_Audio_And_Video/summary_memory.txt"
+  },
+  {
+    "paper_id": "P13",
+    "title": "An improved lightweight YOLOv11 algorithm for weld surface defect detection",
+    "doi": "10.1038/s41598-026-41568-2",
+    "pdf_downloaded": true,
+    "reading_scope": "selected full-text methods/results/limitations reviewed",
+    "topic": "Lightweight detection",
+    "project_application": "YOLO11n/s baseline and compute-budget matched comparisons",
+    "limitation": "No claim that YOLO-Air has been reproduced; no field-test evidence",
+    "memory_note": "book/P13_An_improved_lightweight_YOLOv11_algorithm_for_weld_surface_defect_detection/summary_memory.txt"
+  },
+  {
+    "paper_id": "P14",
+    "title": "Aluminum Reservoir Welding Surface Defect Detection Method Based on Three-Dimensional Vision",
+    "doi": "10.3390/s25030664",
+    "pdf_downloaded": true,
+    "reading_scope": "selected full-text methods/results/limitations reviewed",
+    "topic": "Dimensional measurement",
+    "project_application": "Future calibrated3D branch; ordinary RGB must abstain on hidden depth",
+    "limitation": "Point-cloud laser method does not validate phone RGB accuracy",
+    "memory_note": "book/P14_Aluminum_Reservoir_Welding_Surface_Defect_Detection_Method_Based_on_Three_Dimensional_Vision/summary_memory.txt"
+  }
+]

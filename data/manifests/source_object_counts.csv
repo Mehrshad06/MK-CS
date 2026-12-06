@@ -1,0 +1,15 @@
+﻿dataset,source_class,unique_union_objects
+D03_SmallMAG,convex,187
+D03_SmallMAG,gas,111
+D03_SmallMAG,good,109
+D03_SmallMAG,lof,168
+D03_SmallMAG,lop,231
+D03_SmallMAG,spatter,676
+D03_SmallMAG,undercut,30
+D04_LoHiWELD,deposit,2935
+D04_LoHiWELD,discontinuity,7220
+D04_LoHiWELD,pore,3950
+D04_LoHiWELD,stain,8307
+D05_SMAW_SS45,slag inclusion,978
+D05_SMAW_SS45,spatter,2986
+D05_SMAW_SS45,undercut,1219

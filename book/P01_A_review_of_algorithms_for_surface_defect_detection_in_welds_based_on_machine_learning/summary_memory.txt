@@ -1,0 +1,13 @@
+P01 | A review of algorithms for surface defect detection in welds based on machine learning
+DOI: 10.1016/j.eswa.2025.130188
+Journal: Expert Systems with Applications | publication year: 2026
+PDF locally present: False | read status: abstract/metadata/repository or dataset card only; NOT full-text reviewed
+JCR2024 JIF quartile: Q1; category: COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Scope reviewed: publisher abstract/highlights + Crossref only; full paper unavailable. Do not treat this as a full-text review.
+Focus: machine-learning inspection of weld surfaces, from handcrafted features/classifiers to detection and segmentation. Discusses small/complex defects, computational cost, lightweight deployment and multimodal fusion.
+Use: task framing and a bibliography lead; no dataset count, benchmark winner, or numeric accuracy is accepted from unseen sections.
+Project implication: distinguish classification, localization and pixel masks; select data matching the camera modality.
+Next reading: obtain lawful institutional/author copy and inspect review methods, dataset tables and comparative evaluation.
+خلاصه: مرور جدید و مرتبط است، ولی متن کامل دریافت نشده و ادعای مطالعه کامل نداریم.

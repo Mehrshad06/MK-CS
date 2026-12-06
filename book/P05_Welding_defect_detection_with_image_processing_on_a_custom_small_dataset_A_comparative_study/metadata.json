@@ -1,0 +1,42 @@
+{
+  "id": "P05",
+  "year": 2024,
+  "doi": "10.1049/cim2.70005",
+  "title": "Welding defect detection with image processing on a custom small dataset: A comparative study",
+  "journal": "IET Collaborative Intelligent Manufacturing",
+  "url": "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/cim2.70005",
+  "pdf": [
+    "https://ietresearch.onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cim2.70005"
+  ],
+  "folder": "book\\P05_Welding_defect_detection_with_image_processing_on_a_custom_small_dataset_A_comparative_study",
+  "accessed": "2026-12-06",
+  "page_status": {
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "url": "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/cim2.70005"
+  },
+  "pdf_attempts": [
+    {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://ietresearch.onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cim2.70005"
+    }
+  ],
+  "metadata_status": "existing",
+  "read_status": "selected full-text methods/results/limitations reviewed",
+  "quartile_status": "unverified; do not infer Q1 from impact factor",
+  "pdf_downloaded": true,
+  "quartile": {
+    "system": "JCR JIF quartile",
+    "data_year": 2024,
+    "release": "June 2025",
+    "category": "ENGINEERING, INDUSTRIAL",
+    "value": "Q3",
+    "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+    "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+  },
+  "page_count": 12,
+  "sha256": "a1fee5664c1010436ce73e6980d48cfd3cd1ec768ab954731fdf6efe7ede1194",
+  "needs_access_action": false,
+  "downloaded_pdf_source_url": "https://edit.elte.hu/server/api/core/bitstreams/750f852d-32e6-444c-98db-de6f78e843d1/content"
+}

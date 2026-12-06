@@ -1,0 +1,42 @@
+{
+  "id": "P13",
+  "year": 2026,
+  "doi": "10.1038/s41598-026-41568-2",
+  "title": "An improved lightweight YOLOv11 algorithm for weld surface defect detection",
+  "journal": "Scientific Reports",
+  "url": "https://www.nature.com/articles/s41598-026-41568-2",
+  "pdf": [
+    "https://www.nature.com/articles/s41598-026-41568-2.pdf"
+  ],
+  "folder": "book\\P13_An_improved_lightweight_YOLOv11_algorithm_for_weld_surface_defect_detection",
+  "accessed": "2026-12-06",
+  "page_status": {
+    "status": "existing",
+    "path": "C:\\0Me\\AliMK\\book\\P13_An_improved_lightweight_YOLOv11_algorithm_for_weld_surface_defect_detection\\publisher_page.html",
+    "bytes": 21448
+  },
+  "pdf_attempts": [
+    {
+      "status": "unavailable",
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.nature.com/articles/s41598-026-44962-w.pdf"
+    }
+  ],
+  "metadata_status": "downloaded",
+  "read_status": "selected full-text methods/results/limitations reviewed",
+  "quartile_status": "unverified; do not infer Q1 from impact factor",
+  "pdf_downloaded": true,
+  "quartile": {
+    "system": "JCR JIF quartile",
+    "data_year": 2024,
+    "release": "June 2025",
+    "category": "MULTIDISCIPLINARY SCIENCES",
+    "value": "Q1",
+    "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+    "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+  },
+  "page_count": 16,
+  "sha256": "165ba51690e8a7ec8cd17dfce9c3f4119e019a3b4cab7019131d4377eb869f37",
+  "needs_access_action": false,
+  "downloaded_pdf_source_url": "https://www.nature.com/articles/s41598-026-41568-2.pdf"
+}

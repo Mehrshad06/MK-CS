@@ -1,0 +1,7 @@
+{
+  "integrity_check": "ok",
+  "foreign_key_errors": 0,
+  "images": 6673,
+  "annotations": 29106,
+  "path": "data/curated/v1/weld_catalog.sqlite"
+}

@@ -1,0 +1,50 @@
+{
+  "matrix": [
+    [
+      363,
+      3,
+      0,
+      8,
+      525
+    ],
+    [
+      0,
+      365,
+      3,
+      56,
+      216
+    ],
+    [
+      1,
+      8,
+      1130,
+      7,
+      406
+    ],
+    [
+      29,
+      55,
+      7,
+      1148,
+      608
+    ],
+    [
+      420,
+      167,
+      561,
+      578,
+      0
+    ]
+  ],
+  "labels": [
+    "pore",
+    "deposit",
+    "discontinuity",
+    "stain",
+    "background"
+  ],
+  "rows": "ground_truth",
+  "columns": "predicted",
+  "confidence": 0.25,
+  "iou_threshold": 0.5
+}

@@ -1,0 +1,22 @@
+{
+  "images": 3510,
+  "unique_hashes": 3490,
+  "objects": 9831,
+  "label_granularity": "coarse; no expert fine-label remapping",
+  "material_metadata": "known only at dataset level; do not guess individual material/grade",
+  "source_splits": {
+    "source_test": 189,
+    "source_train": 2784,
+    "source_val": 537
+  },
+  "filename_reconciliations": [
+    {
+      "image": "data/raw/D01_HWD/extracted/HWDD/val/images/structural10287 (2).jpg",
+      "expected_label": "data/raw/D01_HWD/extracted/HWDD/val/labels/structural10287 (2).txt",
+      "actual_label": "data/raw/D01_HWD/extracted/HWDD/val/labels/structural 10287 (2).txt",
+      "rule": "unique_whitespace_normalized_stem"
+    }
+  ],
+  "missing_label_images": [],
+  "role": "supplemental coarse-label cohort; excluded from fine-defect benchmark until provenance/grouping audit"
+}

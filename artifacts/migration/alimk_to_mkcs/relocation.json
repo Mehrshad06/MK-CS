@@ -1,0 +1,17 @@
+{
+  "old_root": "C:\\0Me\\AliMK",
+  "new_root": "C:\\0Me\\MK-CS",
+  "active_metadata_rebased": [
+    "artifacts/training/baseline_20261206_smaw/completed.json",
+    "artifacts/evaluation/baseline_20261206_smaw/test_receipt.json",
+    "models/trained/baseline_20261206_smaw/model_card.json",
+    "data/exports/v2/smaw_originals/dataset.yaml",
+    "artifacts/training/baseline_20261206_smaw/train_val_only.yaml",
+    "artifacts/training/baseline_20261206_lohi/completed.json",
+    "artifacts/evaluation/baseline_20261206_lohi/test_receipt.json",
+    "models/trained/baseline_20261206_lohi/model_card.json",
+    "data/exports/v2/lohi_originals/dataset.yaml",
+    "artifacts/training/baseline_20261206_lohi/train_val_only.yaml"
+  ],
+  "preserved": "raw data, frozen manifests, checkpoint bytes, original args/provenance, earlier reproducibility snapshot"
+}

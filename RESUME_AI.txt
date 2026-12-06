@@ -1,0 +1,26 @@
+Current project root C:\0Me\AliMK. Current package weldlab0.2.0; curated release v2.
+Start with START_HERE.html, docs/RESEARCH_PROTOCOL_FA.txt and data/curated/v2/release.json.
+Legacy work/ collection scripts are archived helpers, not the current pipeline.
+Current code src/weldlab + scripts; six notebooks executed via scripts/build_notebooks.py.
+Two real YOLO11n baselines trained in notebook06; official COCO train/val/test evaluated in notebook07. Read artifacts/evaluation/baseline_20261206/summary.json and docs/TRAINING_RESULTS_FA.txt. Do not tune against exposed test.
+HWD now fully downloaded and verified:3510 images,3490 hashes,9831 boxes; paper reports7560. Keep auxiliary/coarse.
+Baseline3392 originals:2944 LoHi +448 SMAW;71 SMAW source-photo groups; only block proxies for LoHi.
+All source-group/hash overlaps in new primary split zero. Perceptual pair visually reviewed; physical part IDs still unknown.
+All14 papers mapped in artifacts/research/literature_to_design.csv; five full papers still unavailable, do not claim full reading.
+Use .venv/Scripts/python.exe. requirements-lock.txt describes data/EDA/evaluation environment, not CUDA training.
+Before new data/label/split changes choose a new release. Preserve raw files and frozen manifests. Never claim confidence==quality percentage.
+
+Training environment .venv-train: local PyTorch2.5.1+cu121 and torchvision0.20.1+cu121 copied into isolated project venv; actual CUDA and NMS verified. Pip check passed. Never overwrite executed training notebooks via --build-only.
+
+Completed and verified: SMAW79 epochs best59; LoHi70 epochs best50. GPU batch4, seed42, YOLO11n.
+Official AP50:95 train/val/test: SMAW .53926556/.27751016/.29413433; LoHi .31986263/.22267787/.24057834.
+Validation-selected confidence SMAW .45, LoHi .25; test receipts are completed and cached. Do not tune against exposed test.
+Native notebook runner exit0 after localhost network permission and WindowsSelectorEventLoopPolicy fix; check_local_transport fails promptly when blocked.
+All8 notebooks validated,0 errors; 06 has4 inline PNGs,07 has12. All3392 exported images and YOLO labels exactly match frozen manifest;22 tests pass.
+Use docs/RUN_NOTEBOOKS_FA.txt and docs/NEXT_EXPERIMENTS_FA.txt. Models are in models/trained; source checkpoints/recovery in artifacts/training.
+Final audit artifacts/logs/training_final_validation.json; reproducibility snapshot artifacts/reproducibility/baseline_20261206.
+In Codex managed sandbox, C:\0Me\AliMK write access and local Jupyter network access may require renewed turn-scoped request_permissions. No training remains active.
+
+Training environment .venv-train: local PyTorch2.5.1+cu121 and torchvision0.20.1+cu121 copied into isolated project venv; actual CUDA and NMS verified. Pip check passed. Never overwrite executed training notebooks via --build-only.
+
+Training environment .venv-train: local PyTorch2.5.1+cu121 and torchvision0.20.1+cu121 copied into isolated project venv; actual CUDA and NMS verified. Pip check passed. Never overwrite executed training notebooks via --build-only.

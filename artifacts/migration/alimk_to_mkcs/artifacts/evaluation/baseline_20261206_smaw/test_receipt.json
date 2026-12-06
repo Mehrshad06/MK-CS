@@ -1,0 +1,10 @@
+{
+  "checkpoint": "C:\\0Me\\AliMK\\artifacts\\training\\baseline_20261206_smaw\\weights\\best.pt",
+  "checkpoint_sha256": "bfab7f86d49a59a0ab9302e8b2966bc9cbbe4996ac9cc887bee629413fe18cd5",
+  "threshold": 0.45,
+  "imgsz": 640,
+  "nms_iou": 0.7,
+  "prediction_confidence": 0.001,
+  "max_det": 100,
+  "status": "completed_once_predictions_cached"
+}

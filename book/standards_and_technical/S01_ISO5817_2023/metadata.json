@@ -1,0 +1,19 @@
+{
+  "id": "S01_ISO5817_2023",
+  "url": "https://www.iso.org/standard/80209.html",
+  "preview_url": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO%2B5817-2023.pdf",
+  "full_standard_downloaded": false,
+  "accessed": "2026-12-06",
+  "downloads": [
+    {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://www.iso.org/standard/80209.html"
+    },
+    {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO%2B5817-2023.pdf"
+    }
+  ]
+}

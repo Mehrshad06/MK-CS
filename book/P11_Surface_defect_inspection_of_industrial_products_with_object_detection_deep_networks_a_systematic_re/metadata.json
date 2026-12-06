@@ -1,0 +1,43 @@
+{
+  "id": "P11",
+  "year": 2024,
+  "doi": "10.1007/s10462-024-10956-3",
+  "title": "Surface defect inspection of industrial products with object detection deep networks: a systematic review",
+  "journal": "Artificial Intelligence Review",
+  "url": "https://link.springer.com/article/10.1007/s10462-024-10956-3",
+  "pdf": [
+    "https://link.springer.com/content/pdf/10.1007/s10462-024-10956-3.pdf"
+  ],
+  "folder": "book\\P11_Surface_defect_inspection_of_industrial_products_with_object_detection_deep_networks_a_systematic_re",
+  "accessed": "2026-12-06",
+  "page_status": {
+    "status": "existing",
+    "path": "C:\\0Me\\AliMK\\book\\P11_Surface_defect_inspection_of_industrial_products_with_object_detection_deep_networks_a_systematic_re\\publisher_page.html",
+    "bytes": 653344
+  },
+  "pdf_attempts": [
+    {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P11_Surface_defect_inspection_of_industrial_products_with_object_detection_deep_networks_a_systematic_re\\article.pdf",
+      "bytes": 4247252
+    }
+  ],
+  "page_count": 48,
+  "text_extracted": true,
+  "metadata_status": "downloaded",
+  "read_status": "selected full-text methods/results/limitations reviewed",
+  "quartile_status": "unverified; do not infer Q1 from impact factor",
+  "pdf_downloaded": true,
+  "quartile": {
+    "system": "JCR JIF quartile",
+    "data_year": 2024,
+    "release": "June 2025",
+    "category": "COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE",
+    "value": "Q1",
+    "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+    "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+  },
+  "sha256": "94ead672e06b13697dde1b0cad889f734840ccda7d5a7c6f1a7b9adb03f9b3a1",
+  "needs_access_action": false,
+  "downloaded_pdf_source_url": "https://link.springer.com/content/pdf/10.1007/s10462-024-10956-3.pdf"
+}

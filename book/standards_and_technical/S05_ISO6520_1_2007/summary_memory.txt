@@ -1,0 +1,2 @@
+ISO6520-1:2007: geometric imperfections in fusion welding; major families cracks, cavities, solid inclusions, incomplete fusion/penetration, shape/dimensions, miscellaneous. Project dictionary is a practical extension, not the full standard or a verbatim codebook. Do not infer detection method from a taxonomy code. https://gso-sims-preview-doc-aws.s3-eu-west-1.amazonaws.com/iso-6520-1-2007-en.html
+Accessed2026-12-06; downloaded-status in metadata.json.

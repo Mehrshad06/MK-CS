@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weldlab"
+version = "0.2.0"
+description = "Provenance-aware metal weld image curation and reproducible research"
+requires-python = ">=3.12"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "matplotlib", "seaborn", "Pillow", "ImageHash", "PyYAML"]
+
+[project.optional-dependencies]
+notebooks = ["nbformat", "nbclient", "ipykernel"]
+dev = ["pytest", "ruff"]
+evaluation = ["pycocotools"]
+training = ["ultralytics"]
+
+[project.scripts]
+weldlab = "weldlab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["integration: verifies the locally built versioned data release"]
+

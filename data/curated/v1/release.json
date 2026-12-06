@@ -1,0 +1,40 @@
+{
+  "release": "v1",
+  "package_version": "0.2.0",
+  "seed": 42,
+  "source_manifest": "data/manifests/unified_manifest.jsonl",
+  "source_manifest_sha256": "64003815f5dc594ed23eb6d5bd83bc9d9cf554df2e89b251db639354de949209",
+  "inventory_images": 6673,
+  "unique_hashes": 6672,
+  "eligible_images_including_offline_augmentations": 6207,
+  "baseline_images": 3392,
+  "datasets": {
+    "D02_EngineeringStructures256": 100,
+    "D04_LoHiWELD": 3022,
+    "D03_SmallMAG": 288,
+    "D05_SMAW_SS45": 3263
+  },
+  "annotation_actions": {
+    "quarantine": 1,
+    "clip_subpixel": 725
+  },
+  "review_images": 466,
+  "partition_checks": {
+    "group_leakages": 0,
+    "exact_hash_leakages": 0,
+    "groups_checked": 86,
+    "hashes_checked": 6207
+  },
+  "smaw_source_photo_groups": 71,
+  "smaw_original_renderings": 448,
+  "universal_material_coverage_complete": false,
+  "publication_ready_external_test": false,
+  "limitations": [
+    "SMAW grouping reconstructs photo identity, not physical specimen identity.",
+    "LoHi grouping is an acquisition-block proxy; cross-camera specimen matching unavailable.",
+    "Near-duplicate candidates require review; exact-hash/group checks do not prove all independence.",
+    "Empty annotations are not certified healthy welds and are excluded from the positive-only benchmark.",
+    "No quality-percentage or internal-integrity ground truth exists.",
+    "Class vocabularies remain dataset-specific; cross-source label harmonization requires expert review."
+  ]
+}

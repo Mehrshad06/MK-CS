@@ -1,0 +1,38 @@
+{
+  "matrix": [
+    [
+      7,
+      0,
+      0,
+      14
+    ],
+    [
+      0,
+      63,
+      0,
+      20
+    ],
+    [
+      0,
+      0,
+      1,
+      31
+    ],
+    [
+      5,
+      9,
+      5,
+      0
+    ]
+  ],
+  "labels": [
+    "slag inclusion",
+    "spatter",
+    "undercut",
+    "background"
+  ],
+  "rows": "ground_truth",
+  "columns": "predicted",
+  "confidence": 0.45,
+  "iou_threshold": 0.5
+}

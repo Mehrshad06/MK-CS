@@ -1,0 +1,17 @@
+[
+  {
+    "archive": "data\\raw\\D02_EngineeringStructures256\\images.zip",
+    "entries": 100,
+    "crc_error": null
+  },
+  {
+    "archive": "data\\raw\\D02_EngineeringStructures256\\masks.zip",
+    "entries": 100,
+    "crc_error": null
+  },
+  {
+    "archive": "data\\raw\\D04_LoHiWELD\\weld_dataset.zip",
+    "entries": 34570,
+    "crc_error": null
+  }
+]

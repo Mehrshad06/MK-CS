@@ -1,0 +1,2 @@
+TWI lack-of-fusion source: exposed imperfections may be investigated using penetrant/magnetic-particle methods as appropriate; buried defects require methods such as UT/RT. Historic acceptance references on page must not replace current licensed standard tables. RGB cap photo cannot exclude hidden fusion defects.
+Accessed2026-12-06; downloaded-status in metadata.json.

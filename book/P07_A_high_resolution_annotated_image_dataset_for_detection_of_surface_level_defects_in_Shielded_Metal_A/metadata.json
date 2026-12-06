@@ -1,0 +1,41 @@
+{
+  "id": "P07",
+  "year": 2026,
+  "doi": "10.1016/j.dib.2026.113408",
+  "title": "A high-resolution annotated image dataset for detection of surface-level defects in Shielded Metal Arc Welding (SMAW)",
+  "journal": "Data in Brief",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2352340926009546",
+  "pdf": [
+    "https://www.sciencedirect.com/science/article/pii/S2352340926009546/pdfft"
+  ],
+  "folder": "book\\P07_A_high_resolution_annotated_image_dataset_for_detection_of_surface_level_defects_in_Shielded_Metal_A",
+  "accessed": "2026-12-06",
+  "page_status": {
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352340926009546"
+  },
+  "pdf_attempts": [
+    {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352340926009546/pdfft"
+    }
+  ],
+  "metadata_status": "existing",
+  "read_status": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+  "quartile_status": "unverified; do not infer Q1 from impact factor",
+  "pdf_downloaded": false,
+  "quartile": {
+    "system": "JCR JIF quartile",
+    "data_year": 2024,
+    "release": "June 2025",
+    "category": "MULTIDISCIPLINARY SCIENCES",
+    "value": "Q3",
+    "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+    "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+  },
+  "page_count": null,
+  "sha256": null,
+  "needs_access_action": true
+}

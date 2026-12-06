@@ -1,0 +1,13 @@
+P13 | An improved lightweight YOLOv11 algorithm for weld surface defect detection
+DOI: 10.1038/s41598-026-41568-2
+Journal: Scientific Reports | publication year: 2026
+PDF locally present: True | read status: selected full-text methods/results/limitations reviewed
+JCR2024 JIF quartile: Q1; category: MULTIDISCIPLINARY SCIENCES. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Reviewed: abstract, dataset/method descriptions, comparisons, conclusion, availability; published DOI verified against Nature/PubMed.
+YOLO-Air modifies YOLO11n backbone/neck/head for lower computation. Evaluated on Welding Defect Test-V2 and NEU-DET; NEU-DET is strip-steel surface imagery, not weld imagery.
+Abstract reports mAP50 improvement1.3 percentage points, parameters reduction17.3%, FLOP reduction31.7%, conditional on its experiment. Do not compare FPS across different hardware or claim field deployment; conclusion states no large-scale engineering deployment/real-world field test.
+Reproducibility caveat: text calls datasets open-source, but final availability says not public except author request. Resolve exact dataset version/split before reproducing.
+Full PDF available; Nature publication and revised record distinguishable. Use as2026 lightweight baseline idea, not evidence that architecture alone solves data scarcity.
+خلاصه: روش جدید و کم‌حجم است؛ داده و شرایط آزمون باید جدا بررسی شوند.

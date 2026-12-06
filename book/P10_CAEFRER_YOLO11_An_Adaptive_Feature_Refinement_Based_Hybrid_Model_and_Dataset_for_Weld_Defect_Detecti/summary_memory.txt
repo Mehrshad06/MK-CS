@@ -1,0 +1,15 @@
+P10 | CAEFRER-YOLO11: An Adaptive Feature Refinement-Based Hybrid Model and Dataset for Weld Defect Detection
+DOI: 10.3390/ma19214534
+Journal: Materials | publication year: 2026
+PDF locally present: True | read status: selected full-text methods/results/limitations reviewed
+JCR2024 JIF quartile: Q2; category: METALLURGY & METALLURGICAL ENGINEERING. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Reviewed: full-text dataset section/Table1/Fig4, Table5, discussion and availability.
+HWD combines2073 collected RGB images +1437 WDD images =3510; split2784/537/189. Materials ST37, Hardox450, aluminum; MAG/MIG/SAW, phone imagery. Per-image material labels must not be inferred from aggregate metadata.
+Three COARSE classes: surface, structural, geometry. Structural name does not prove a buried defect is observable from RGB. 7560 object instances reported; objects != images.
+CAEFRER-YOLO11 hybrid encoder/RT-DETR-style decoder. Table5 mAP50:95=55.73±1.58%, versus RT-DETR-L54.98±1.47; three random seeds. Benefit modest, class-dependent; video frames require group-aware leakage audit.
+Zenodo10.5281/zenodo.23468201 advertises CC BY4.0; metadata downloaded, ZIP endpoints returned403. WDD-derived content requires upstream provenance review; do not independently test on overlapping WDD/HWD.
+خلاصه: چندفلزی است اما سه برچسبش بسیار کلی‌اند و جنس تک‌عکس‌ها معلوم نیست.
+
+UPDATE2026-12-06 phase2: HWD archive retrieved with standard Python HTTP client; published MD5 and ZIP CRC verified.3510 records,3490 hashes,9831 raw boxes; P10 reports7560. Keep coarse labels/unknown per-image material and upstream overlap concerns. See data/manifests/hwd_import_report.json.

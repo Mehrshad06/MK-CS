@@ -1,0 +1,2 @@
+# Frozen manifests/checkpoints use byte hashes; never rewrite line endings on clone.
+* -text

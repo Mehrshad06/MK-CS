@@ -1,0 +1,15 @@
+﻿project_label,image_records
+02_cavities/surface_pore,31
+03_solid_inclusions/visible_slag_inclusion,636
+05_shape_dimensions/excessive_convexity,126
+05_shape_dimensions/undercut,813
+06_miscellaneous/spatter,2374
+07_reference/no_target_annotations,77
+08_source_specific/lohi_deposit,1538
+08_source_specific/lohi_discontinuity,2861
+08_source_specific/lohi_pore,744
+08_source_specific/lohi_stain,2117
+08_source_specific/source_good,85
+08_source_specific/source_lof,101
+08_source_specific/source_lop,159
+09_unmapped/segmentation_only,100

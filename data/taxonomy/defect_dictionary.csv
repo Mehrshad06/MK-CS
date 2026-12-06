@@ -1,0 +1,50 @@
+﻿key,persian,observability
+01_cracks/longitudinal_crack,ترک طولی,surface_if_resolved
+01_cracks/transverse_crack,ترک عرضی,surface_if_resolved
+01_cracks/crater_crack,ترک چاله انتهایی,surface_if_resolved
+01_cracks/branching_crack,ترک منشعب,surface_if_resolved
+01_cracks/microcrack,ریزترک؛ معمولاً نیازمند بزرگنمایی/آزمون,not_reliably_RGB
+02_cavities/surface_pore,حفره گازی باز به سطح,surface
+02_cavities/clustered_surface_porosity,تخلخل سطحی خوشه‌ای,surface
+02_cavities/linear_surface_porosity,تخلخل سطحی خطی,surface
+02_cavities/crater_pipe,حفره انقباضی چاله انتهایی,surface_if_open
+02_cavities/internal_porosity,تخلخل داخلی,requires_NDT
+03_solid_inclusions/visible_slag_inclusion,آخال سرباره قابل رؤیت در سطح,surface_if_exposed
+03_solid_inclusions/internal_slag_inclusion,آخال سرباره داخلی,requires_NDT
+03_solid_inclusions/tungsten_inclusion,آخال تنگستن,usually_requires_NDT
+03_solid_inclusions/oxide_inclusion,آخال اکسیدی,often_requires_NDT
+04_fusion_penetration/lack_of_fusion,عدم ذوب یا اتصال کامل؛ نوع و محل باید مشخص شود,conditional_or_NDT
+04_fusion_penetration/incomplete_root_penetration,نفوذ ناقص ریشه؛ عکس رویه به‌تنهایی کافی نیست,root_view_or_NDT
+05_shape_dimensions/undercut,بریدگی کناره جوش,surface_depth_needs_scale_or_3D
+05_shape_dimensions/overlap,روی‌هم‌افتادگی فلز جوش در کناره,surface_or_profile
+05_shape_dimensions/excessive_convexity,تحدب بیش از حد,profile_or_3D
+05_shape_dimensions/excess_weld_metal,فلز جوش اضافی,profile_or_3D
+05_shape_dimensions/underfill,کم‌پرشدگی,profile_or_3D
+05_shape_dimensions/root_concavity,تقعر ریشه,root_view_or_3D
+05_shape_dimensions/excessive_penetration,نفوذ اضافی,root_view_or_3D
+05_shape_dimensions/burn_through,سوختگی و سوراخ‌شدگی,surface_if_visible
+05_shape_dimensions/linear_misalignment,ناهم‌راستایی خطی,geometry_with_context
+05_shape_dimensions/angular_misalignment,ناهم‌راستایی زاویه‌ای,geometry_with_context
+05_shape_dimensions/irregular_bead_profile,پروفیل نامنظم گرده,surface_and_profile
+05_shape_dimensions/insufficient_fillet_size,اندازه ناکافی جوش گوشه,requires_scale_and_design
+05_shape_dimensions/skipped_weld,بخش جوش‌نخورده در مسیر مورد انتظار,requires_design_context
+05_shape_dimensions/crater_depression,گودی چاله انتهایی,surface_or_3D
+06_miscellaneous/spatter,پاشش اطراف جوش,surface
+06_miscellaneous/arc_strike,اثر برخورد ناخواسته قوس,surface
+06_miscellaneous/surface_damage,آسیب سطحی، خراش یا سنگ‌زنی,surface
+06_miscellaneous/oxidation_heat_tint,اکسیدشدگی یا رنگ حرارتی؛ پذیرش وابسته به کاربرد,surface_color_conditional
+07_reference/no_visible_target_defect,بدون عیب هدفِ قابل مشاهده؛ به معنی تأیید سلامت داخلی نیست,surface_only
+07_reference/no_target_annotations,فایل منبع هیچ عیب هدفی برچسب نزده؛ سلامت تأیید نشده است,annotation_absence_only
+07_reference/unassessable,عکس غیرقابل ارزیابی، تار یا فاقد دید کافی,image_quality
+08_source_specific/lohi_pore,برچسب pore منبع LoHi؛ نگاشت قطعی به نوع ریزتر انجام نشده,source_label
+08_source_specific/lohi_deposit,برچسب deposit منبع LoHi؛ الزاماً مساوی spatter نیست,source_label
+08_source_specific/lohi_discontinuity,برچسب discontinuity منبع LoHi؛ الزاماً crack نیست,source_label
+08_source_specific/lohi_stain,برچسب stain منبع LoHi؛ الزاماً oxidation نیست,source_label
+08_source_specific/source_good,برچسب good منبع؛ حکم استاندارد صادر نمی‌شود,source_label
+08_source_specific/source_lop,برچسب Lop منبع؛ بدون تغییر نگهداری شود,source_label_conditional
+08_source_specific/source_lof,برچسب Lof منبع؛ بدون تغییر نگهداری شود,source_label_conditional
+08_source_specific/broad_surface_defect,گروه کلی surface در HWD؛ چند عیب متفاوت,coarse_label
+08_source_specific/broad_structural_defect,گروه کلی structural در HWD؛ اثبات عیب پنهان نیست,coarse_label
+08_source_specific/broad_geometry_defect,گروه کلی geometry در HWD,coarse_label
+09_unmapped/segmentation_only,ماسک جداسازی موجود است؛ معنای کلاس‌های عیب معلوم نیست,unmapped
+09_unmapped/unknown_source_class,کلاس منبع هنوز نگاشت نشده است,unmapped

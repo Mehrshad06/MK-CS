@@ -1,0 +1,29 @@
+{
+  "cohort": "smaw",
+  "session": "baseline_20261206",
+  "model": "YOLO11n",
+  "seed": 42,
+  "weights_sha256": "bfab7f86d49a59a0ab9302e8b2966bc9cbbe4996ac9cc887bee629413fe18cd5",
+  "source_checkpoint": "C:\\0Me\\AliMK\\artifacts\\training\\baseline_20261206_smaw\\weights\\best.pt",
+  "manifest_sha256": "d8f27c6f8f40351ff6e305a15bda1133c9c0ee510247d83beccfe7454ebfc9d9",
+  "classes_in_order": [
+    "slag inclusion",
+    "spatter",
+    "undercut"
+  ],
+  "imgsz": 640,
+  "confidence": 0.45,
+  "confidence_source": "validation micro F1",
+  "outputs": [
+    "defect bounding boxes",
+    "uncalibrated detector confidence"
+  ],
+  "not_estimated": [
+    "metal grade",
+    "welding process",
+    "mechanical integrity",
+    "quality percentage"
+  ],
+  "evaluation": "C:\\0Me\\AliMK\\artifacts\\evaluation\\baseline_20261206_smaw",
+  "limitations": "positive-only data; source groups do not certify physical specimen independence"
+}

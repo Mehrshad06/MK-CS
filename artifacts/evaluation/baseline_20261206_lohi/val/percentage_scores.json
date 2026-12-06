@@ -1,0 +1,51 @@
+{
+  "micro": {
+    "TP": 2354,
+    "FP": 1196,
+    "FN": 1647,
+    "precision_percent": 66.30985915492957,
+    "recall_percent": 58.8352911772057,
+    "F1_percent": 62.349357700966756
+  },
+  "per_class": {
+    "pore": {
+      "TP": 430,
+      "FP": 176,
+      "FN": 530,
+      "precision_percent": 70.95709570957096,
+      "recall_percent": 44.79166666666667,
+      "F1_percent": 54.91698595146871
+    },
+    "deposit": {
+      "TP": 116,
+      "FP": 90,
+      "FN": 269,
+      "precision_percent": 56.310679611650485,
+      "recall_percent": 30.129870129870127,
+      "F1_percent": 39.25549915397631
+    },
+    "discontinuity": {
+      "TP": 927,
+      "FP": 351,
+      "FN": 454,
+      "precision_percent": 72.53521126760563,
+      "recall_percent": 67.12527154236061,
+      "F1_percent": 69.7254606995111
+    },
+    "stain": {
+      "TP": 881,
+      "FP": 579,
+      "FN": 394,
+      "precision_percent": 60.342465753424655,
+      "recall_percent": 69.09803921568628,
+      "F1_percent": 64.42413162705667
+    }
+  },
+  "macro_F1_percent": 57.0805193580032,
+  "confidence": 0.25,
+  "iou_threshold": 0.5,
+  "accuracy": null,
+  "accuracy_reason": "Object detection has no defined count of true-negative boxes",
+  "matching": "Cached class-agnostic greedy IoU matching; wrong class counts as both FP and FN",
+  "zero_division": 0
+}

@@ -1,0 +1,45 @@
+{
+  "id": "P09",
+  "year": 2025,
+  "doi": "10.3390/s25206314",
+  "title": "DEIM-SFA: A Multi-Module Enhanced Model for Accurate Detection of Weld Surface Defects",
+  "journal": "Sensors",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567865/",
+  "pdf": [
+    "https://www.mdpi.com/10.3390/s25206314/pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567865/pdf/sensors-25-06314.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567865/pdf/sensors-25-06314.pdf"
+  ],
+  "folder": "book\\P09_DEIM_SFA_A_Multi_Module_Enhanced_Model_for_Accurate_Detection_of_Weld_Surface_Defects",
+  "accessed": "2026-12-06",
+  "page_status": {
+    "status": "existing",
+    "path": "C:\\0Me\\AliMK\\book\\P09_DEIM_SFA_A_Multi_Module_Enhanced_Model_for_Accurate_Detection_of_Weld_Surface_Defects\\publisher_page.html",
+    "bytes": 234410
+  },
+  "pdf_attempts": [
+    {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P09_DEIM_SFA_A_Multi_Module_Enhanced_Model_for_Accurate_Detection_of_Weld_Surface_Defects\\article.pdf",
+      "bytes": 3885509
+    }
+  ],
+  "page_count": 21,
+  "text_extracted": true,
+  "metadata_status": "existing",
+  "read_status": "selected full-text methods/results/limitations reviewed",
+  "quartile_status": "unverified; do not infer Q1 from impact factor",
+  "pdf_downloaded": true,
+  "quartile": {
+    "system": "JCR JIF quartile",
+    "data_year": 2024,
+    "release": "June 2025",
+    "category": "INSTRUMENTS & INSTRUMENTATION",
+    "value": "Q2",
+    "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+    "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+  },
+  "sha256": "486f56e768811a3b8f8d445b833cae767cffd1401b0bfb748abeda4d3b137e25",
+  "needs_access_action": false,
+  "downloaded_pdf_source_url": "https://mdpi-res.com/d_attachment/sensors/sensors-25-06314/article_deploy/sensors-25-06314.pdf"
+}

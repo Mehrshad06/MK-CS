@@ -1,0 +1,2 @@
+ISO5817:2023: acceptance quality levels B/C/D for fusion weld imperfections in steel, nickel, titanium/alloys, excluding beam welding. B most stringent. Not a numeric percent score; not a guarantee of fitness for service. Scope/page reviewed online; full standard not obtained. https://www.iso.org/standard/80209.html
+Accessed2026-12-06; downloaded-status in metadata.json.

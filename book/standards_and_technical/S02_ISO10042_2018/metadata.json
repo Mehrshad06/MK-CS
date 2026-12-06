@@ -1,0 +1,19 @@
+{
+  "id": "S02_ISO10042_2018",
+  "url": "https://www.iso.org/standard/70566.html",
+  "preview_url": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO%2B10042-2018.pdf",
+  "full_standard_downloaded": false,
+  "accessed": "2026-12-06",
+  "downloads": [
+    {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://www.iso.org/standard/70566.html"
+    },
+    {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO%2B10042-2018.pdf"
+    }
+  ]
+}

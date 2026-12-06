@@ -1,0 +1,9 @@
+RESEARCH MEMORY | 2026-12-06 | project C:\0Me\AliMK
+Read catalog.csv first; each source has summary_memory.txt. No trained model yet.
+Scope: completed metal weld surface photographs; never mix X-ray, thermal, point-cloud, or during-weld frames into this RGB pool.
+Four informal labels from friend not accepted as taxonomy. Independent axes: metal/grade, process, joint, weld form, movement pattern, multi-label imperfection, standard-based acceptance.
+Critical P03: validation mAP50 .94 vs test .24. P10: HWD has coarse labels and overlap with WDD. P14: 3D laser, not phone RGB. P01/P02: abstract only, paywall/access blocked.
+No universal percent quality: confidence != quality, aesthetic regularity != penetration/strength. Need WPS, material, thickness, calibrated measurements, inspector and appropriate NDT for internal claims.
+Read data/manifests/validation_report.json for actual downloaded coverage; empty taxonomy folders are not a complete dataset. Source licences must be checked before training.
+
+PHASE2 UPDATE: Current data/curated/v2,10183 records/10162 hashes;3392 baseline originals; six executed notebooks and16 descriptive figures. HWD now downloaded:9831 archived boxes versus7560 paper-reported; keep coarse/auxiliary. All14 papers mapped in artifacts/research/literature_to_design.csv. No model trained. Start START_HERE.html and RESUME_AI.txt.

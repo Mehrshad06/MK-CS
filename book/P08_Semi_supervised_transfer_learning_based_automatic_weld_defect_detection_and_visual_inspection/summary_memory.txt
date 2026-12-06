@@ -1,0 +1,13 @@
+P08 | Semi-supervised transfer learning-based automatic weld defect detection and visual inspection
+DOI: 10.1016/j.engstruct.2023.116580
+Journal: Engineering Structures | publication year: 2023
+PDF locally present: False | read status: abstract/metadata/repository or dataset card only; NOT full-text reviewed
+JCR2024 JIF quartile: Q1; category: ENGINEERING, CIVIL. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Reviewed: Crossref, publisher-level abstract information and author-supplied GitHub repository only; full paper unavailable.
+Proposes semi-supervised transfer-learning segmentation and a weld visual inspection framework. Local author archive has100 images and100 matching256px masks; this count is independently verified from ZIPs, not an asserted count for the entire paper experiment.
+Image pixels were visually inspected in a contact sheet. Exact material/process and mask-class semantics are not documented by the downloaded README. Store as unknown material/process and segmentation_only. Do NOT invent per-defect classes from binary mask appearance.
+Repository asks for citation but supplies no explicit dataset licence found; local research staging only, downstream training/distribution eligibility pending licence clarification.
+Use: segmentation exploration once mask meaning and reuse permission are resolved; cannot serve as ground truth for quality percentages.
+خلاصه: ۱۰۰ تصویر و ماسک واقعی دریافت شد؛ معنای کلاس ماسک و مجوز بازاستفاده نامشخص است.

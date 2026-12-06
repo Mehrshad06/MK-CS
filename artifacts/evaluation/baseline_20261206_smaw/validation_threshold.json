@@ -1,0 +1,86 @@
+{
+  "selected": {
+    "confidence": 0.45,
+    "micro_F1_IoU50": 0.6283185840707964
+  },
+  "curve": [
+    {
+      "confidence": 0.05,
+      "micro_F1_IoU50": 0.4133611691022965
+    },
+    {
+      "confidence": 0.1,
+      "micro_F1_IoU50": 0.4932249322493225
+    },
+    {
+      "confidence": 0.15,
+      "micro_F1_IoU50": 0.5579937304075235
+    },
+    {
+      "confidence": 0.2,
+      "micro_F1_IoU50": 0.5675675675675675
+    },
+    {
+      "confidence": 0.25,
+      "micro_F1_IoU50": 0.5942028985507246
+    },
+    {
+      "confidence": 0.3,
+      "micro_F1_IoU50": 0.6206896551724138
+    },
+    {
+      "confidence": 0.35,
+      "micro_F1_IoU50": 0.6265060240963856
+    },
+    {
+      "confidence": 0.4,
+      "micro_F1_IoU50": 0.628099173553719
+    },
+    {
+      "confidence": 0.45,
+      "micro_F1_IoU50": 0.6283185840707964
+    },
+    {
+      "confidence": 0.5,
+      "micro_F1_IoU50": 0.6203703703703703
+    },
+    {
+      "confidence": 0.55,
+      "micro_F1_IoU50": 0.6124401913875598
+    },
+    {
+      "confidence": 0.6,
+      "micro_F1_IoU50": 0.6019417475728155
+    },
+    {
+      "confidence": 0.65,
+      "micro_F1_IoU50": 0.5538461538461539
+    },
+    {
+      "confidence": 0.7,
+      "micro_F1_IoU50": 0.5319148936170213
+    },
+    {
+      "confidence": 0.75,
+      "micro_F1_IoU50": 0.5
+    },
+    {
+      "confidence": 0.8,
+      "micro_F1_IoU50": 0.45454545454545453
+    },
+    {
+      "confidence": 0.85,
+      "micro_F1_IoU50": 0.3105590062111801
+    },
+    {
+      "confidence": 0.9,
+      "micro_F1_IoU50": 0.14965986394557823
+    },
+    {
+      "confidence": 0.95,
+      "micro_F1_IoU50": 0.0
+    }
+  ],
+  "selection_split": "val",
+  "caveat": "Positive-only source dataset; no deployment false-alarm estimate"
+}

@@ -1,0 +1,19 @@
+{
+  "free_MiB": 4892,
+  "temperature_C": 59,
+  "used_MiB": 3057,
+  "epoch": 70,
+  "elapsed_seconds": 2697.4,
+  "allocated_MiB": 124,
+  "reserved_MiB": 720,
+  "metrics": {
+    "metrics/precision(B)": 0.60713,
+    "metrics/recall(B)": 0.57961,
+    "metrics/mAP50(B)": 0.5895,
+    "metrics/mAP50-95(B)": 0.23559,
+    "val/box_loss": 2.09024,
+    "val/cls_loss": 1.32029,
+    "val/dfl_loss": 1.6239
+  },
+  "stop_reason": []
+}

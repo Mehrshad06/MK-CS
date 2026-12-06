@@ -1,0 +1,7 @@
+{
+  "status": "completed",
+  "notebooks": [
+    "06_safe_baseline_training.ipynb",
+    "07_evaluation_and_inference.ipynb"
+  ]
+}

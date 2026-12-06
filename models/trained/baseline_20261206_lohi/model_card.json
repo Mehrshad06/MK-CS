@@ -1,0 +1,30 @@
+{
+  "cohort": "lohi",
+  "session": "baseline_20261206",
+  "model": "YOLO11n",
+  "seed": 42,
+  "weights_sha256": "88361a3ba987b4d579cb36f024df1691e677150af7e78cbc081f2a621a959d85",
+  "source_checkpoint": "C:\\0Me\\MK-CS\\artifacts\\training\\baseline_20261206_lohi\\weights\\best.pt",
+  "manifest_sha256": "d8f27c6f8f40351ff6e305a15bda1133c9c0ee510247d83beccfe7454ebfc9d9",
+  "classes_in_order": [
+    "pore",
+    "deposit",
+    "discontinuity",
+    "stain"
+  ],
+  "imgsz": 640,
+  "confidence": 0.25,
+  "confidence_source": "validation micro F1",
+  "outputs": [
+    "defect bounding boxes",
+    "uncalibrated detector confidence"
+  ],
+  "not_estimated": [
+    "metal grade",
+    "welding process",
+    "mechanical integrity",
+    "quality percentage"
+  ],
+  "evaluation": "C:\\0Me\\MK-CS\\artifacts\\evaluation\\baseline_20261206_lohi",
+  "limitations": "positive-only data; source groups do not certify physical specimen independence"
+}

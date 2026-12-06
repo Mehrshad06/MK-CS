@@ -1,0 +1,8 @@
+{
+  "release": "v2",
+  "figures": 16,
+  "notebooks": 6,
+  "experiments": 9,
+  "hwd_hash_leakage_groups": 8,
+  "model_training_executed": false
+}

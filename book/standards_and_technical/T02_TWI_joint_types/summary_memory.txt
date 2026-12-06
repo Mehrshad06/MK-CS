@@ -1,0 +1,2 @@
+TWI design source: joint configurations butt/tee/corner/lap/edge are separate from weld form butt/groove vs fillet. Fillet welds can join tee, lap and corner joints. Convex appearance alone is not extra strength. Capture design dimensions before issuing acceptance decisions.
+Accessed2026-12-06; downloaded-status in metadata.json.

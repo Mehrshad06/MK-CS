@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_package": "0.2.0",
+  "release": "v2",
+  "gpu": "NVIDIA GeForce RTX4070 Laptop GPU",
+  "reported_vram_MiB": 8188,
+  "reported_driver": "572.83",
+  "training_framework_installed": false,
+  "gpu_training_executed": false
+}

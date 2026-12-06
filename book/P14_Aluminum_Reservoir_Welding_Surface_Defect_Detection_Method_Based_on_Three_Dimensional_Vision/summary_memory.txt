@@ -1,0 +1,13 @@
+P14 | Aluminum Reservoir Welding Surface Defect Detection Method Based on Three-Dimensional Vision
+DOI: 10.3390/s25030664
+Journal: Sensors | publication year: 2025
+PDF locally present: True | read status: selected full-text methods/results/limitations reviewed
+JCR2024 JIF quartile: Q2; category: INSTRUMENTS & INSTRUMENTATION. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Reviewed: abstract,3D sensing methodology, results/limitations, section5 conclusions and availability.
+Aluminum vehicle reservoir welds measured with laser-line-scanner point clouds. Geometry/normal/curvature and template matching classify holes, craters, undercut; this is NOT an ordinary2D phone-camera detector.
+Paper reports97.1% recognition,98.9% classification and area measurement error below20%, in a product-specific small experimental setting. Abstract uses precision terminology; conclusion uses classification accuracy, so do not equate the two without protocol inspection.
+Authors acknowledge limited defect samples and unverified transfer to other products/processes. Data not public; author request required.
+Use: strong reason to collect calibrated geometry/depth if assessing undercut depth or concavity numerically. A generic RGB score cannot inherit this result.
+خلاصه: برای آلومینیوم مرتبط است، اما حسگر سه‌بعدی دارد و عددش قابل انتقال به عکس موبایل نیست.

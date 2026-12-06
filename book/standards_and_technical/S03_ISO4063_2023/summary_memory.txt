@@ -1,0 +1,2 @@
+ISO4063:2023: process nomenclature/reference numbers. Use process as separate axis from metal, joint and defect. Main/group/subgroup hierarchy; not every process variant enumerated. Official scope reviewed, full text not obtained. https://www.iso.org/standard/75108.html
+Accessed2026-12-06; downloaded-status in metadata.json.

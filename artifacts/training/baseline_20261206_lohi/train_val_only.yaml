@@ -1,0 +1,8 @@
+path: C:\0Me\MK-CS\data\exports\v2\lohi_originals
+train: images/train
+val: images/val
+names:
+  0: pore
+  1: deposit
+  2: discontinuity
+  3: stain

@@ -1,0 +1,43 @@
+{
+  "id": "P04",
+  "year": 2024,
+  "doi": "10.1038/s41598-024-52451-3",
+  "title": "Research on surface defect detection algorithm of pipeline weld based on YOLOv7",
+  "journal": "Scientific Reports",
+  "url": "https://www.nature.com/articles/s41598-024-52451-3",
+  "pdf": [
+    "https://www.nature.com/articles/s41598-024-52451-3.pdf"
+  ],
+  "folder": "book\\P04_Research_on_surface_defect_detection_algorithm_of_pipeline_weld_based_on_YOLOv7",
+  "accessed": "2026-12-06",
+  "page_status": {
+    "status": "existing",
+    "path": "C:\\0Me\\AliMK\\book\\P04_Research_on_surface_defect_detection_algorithm_of_pipeline_weld_based_on_YOLOv7\\publisher_page.html",
+    "bytes": 390774
+  },
+  "pdf_attempts": [
+    {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P04_Research_on_surface_defect_detection_algorithm_of_pipeline_weld_based_on_YOLOv7\\article.pdf",
+      "bytes": 4878692
+    }
+  ],
+  "page_count": 20,
+  "text_extracted": true,
+  "metadata_status": "downloaded",
+  "read_status": "selected full-text methods/results/limitations reviewed",
+  "quartile_status": "unverified; do not infer Q1 from impact factor",
+  "pdf_downloaded": true,
+  "quartile": {
+    "system": "JCR JIF quartile",
+    "data_year": 2024,
+    "release": "June 2025",
+    "category": "MULTIDISCIPLINARY SCIENCES",
+    "value": "Q1",
+    "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+    "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+  },
+  "sha256": "cf571b2c933ef0fba82729fdbc8dec9ec3643b835bee4333faea45008e1de31e",
+  "needs_access_action": false,
+  "downloaded_pdf_source_url": "https://www.nature.com/articles/s41598-024-52451-3.pdf"
+}

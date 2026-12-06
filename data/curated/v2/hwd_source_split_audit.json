@@ -1,0 +1,94 @@
+{
+  "cross_partition_exact_hash_groups": [
+    {
+      "sha256": "983d9eb06c3434383a60aef4b555df5f46aadcc7852040f9ec7a4a9226af4489",
+      "image_ids": [
+        "D01_HWD_test_983d9eb06c3434383a60aef4",
+        "D01_HWD_train_983d9eb06c3434383a60aef4"
+      ],
+      "source_partitions": [
+        "source_test",
+        "source_train"
+      ]
+    },
+    {
+      "sha256": "d08a7a1d782cf1ccd8b4999333e986e2cd5f007672d8c70fcdc52c42a1b878c1",
+      "image_ids": [
+        "D01_HWD_test_d08a7a1d782cf1ccd8b49993",
+        "D01_HWD_train_d08a7a1d782cf1ccd8b49993"
+      ],
+      "source_partitions": [
+        "source_test",
+        "source_train"
+      ]
+    },
+    {
+      "sha256": "7cb3bdf9a10b266e5a5d1b294c9d71dae01ee0c788ba67242b504b8ac8f1bba1",
+      "image_ids": [
+        "D01_HWD_test_7cb3bdf9a10b266e5a5d1b29",
+        "D01_HWD_val_7cb3bdf9a10b266e5a5d1b29"
+      ],
+      "source_partitions": [
+        "source_test",
+        "source_val"
+      ]
+    },
+    {
+      "sha256": "5deedf661743c9fbe39d721eb2978dd2a6e32a1a79d2f591e3957509bd9f5418",
+      "image_ids": [
+        "D01_HWD_train_5deedf661743c9fbe39d721e",
+        "D01_HWD_val_5deedf661743c9fbe39d721e"
+      ],
+      "source_partitions": [
+        "source_train",
+        "source_val"
+      ]
+    },
+    {
+      "sha256": "42b9136bc07a26d3d75975f2835ba1bcfd4a73e9c98581bd63a3fb8616850209",
+      "image_ids": [
+        "D01_HWD_train_42b9136bc07a26d3d75975f2",
+        "D01_HWD_val_42b9136bc07a26d3d75975f2"
+      ],
+      "source_partitions": [
+        "source_train",
+        "source_val"
+      ]
+    },
+    {
+      "sha256": "6c02e98282ec9684d943f11e8bf9eb5bc3fff7d1ac085b7cc52038ca45dcd500",
+      "image_ids": [
+        "D01_HWD_train_6c02e98282ec9684d943f11e",
+        "D01_HWD_val_6c02e98282ec9684d943f11e"
+      ],
+      "source_partitions": [
+        "source_train",
+        "source_val"
+      ]
+    },
+    {
+      "sha256": "e99c0fde539d2318c8c128834719157cb4e4aa0403ebd3c9c9fccd67252ad53d",
+      "image_ids": [
+        "D01_HWD_train_e99c0fde539d2318c8c12883",
+        "D01_HWD_val_e99c0fde539d2318c8c12883"
+      ],
+      "source_partitions": [
+        "source_train",
+        "source_val"
+      ]
+    },
+    {
+      "sha256": "23c6ffd1af8c91f8200a7132db3c056d6133af709a2f1d47448d61e7da28f831",
+      "image_ids": [
+        "D01_HWD_train_23c6ffd1af8c91f8200a7132",
+        "D01_HWD_val_23c6ffd1af8c91f8200a7132"
+      ],
+      "source_partitions": [
+        "source_train",
+        "source_val"
+      ]
+    }
+  ],
+  "count": 8,
+  "used_as_independent_test": false
+}

@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "images_and_labels_verified": 3392,
+  "frozen_manifest_sha256": "d8f27c6f8f40351ff6e305a15bda1133c9c0ee510247d83beccfe7454ebfc9d9",
+  "frozen_code_unchanged": true,
+  "notebooks": [
+    {
+      "name": "00_scope_and_literature.ipynb",
+      "executed_cells": 3,
+      "errors": 0,
+      "inline_png": 0
+    },
+    {
+      "name": "01_inventory_and_data_quality.ipynb",
+      "executed_cells": 5,
+      "errors": 0,
+      "inline_png": 4
+    },
+    {
+      "name": "02_grouping_and_frozen_splits.ipynb",
+      "executed_cells": 4,
+      "errors": 0,
+      "inline_png": 4
+    },
+    {
+      "name": "03_exploratory_analysis.ipynb",
+      "executed_cells": 5,
+      "errors": 0,
+      "inline_png": 7
+    },
+    {
+      "name": "04_database_and_training_exports.ipynb",
+      "executed_cells": 4,
+      "errors": 0,
+      "inline_png": 0
+    },
+    {
+      "name": "05_experiment_design_and_real_evaluation.ipynb",
+      "executed_cells": 4,
+      "errors": 0,
+      "inline_png": 0
+    },
+    {
+      "name": "06_safe_baseline_training.ipynb",
+      "executed_cells": 7,
+      "errors": 0,
+      "inline_png": 4
+    },
+    {
+      "name": "07_evaluation_and_inference.ipynb",
+      "executed_cells": 7,
+      "errors": 0,
+      "inline_png": 12
+    },
+    {
+      "name": "08_percentage_detection_scores.ipynb",
+      "executed_cells": 2,
+      "errors": 0,
+      "inline_png": 2
+    }
+  ],
+  "models": {
+    "smaw": {
+      "sha256": "bfab7f86d49a59a0ab9302e8b2966bc9cbbe4996ac9cc887bee629413fe18cd5",
+      "epochs": 79,
+      "threshold": 0.45,
+      "group_counts": {
+        "train": 43,
+        "val": 14,
+        "test": 14
+      }
+    },
+    "lohi": {
+      "sha256": "88361a3ba987b4d579cb36f024df1691e677150af7e78cbc081f2a621a959d85",
+      "epochs": 70,
+      "threshold": 0.25,
+      "group_counts": {
+        "train": 9,
+        "val": 3,
+        "test": 3
+      }
+    }
+  },
+  "hardware": "NVIDIA GeForce RTX 4070 Laptop GPU, 572.83, 8188 MiB",
+  "native_runner_exit": {
+    "exit_code": 0,
+    "scope": "relocated project, completed models reused; cached evaluation"
+  }
+}

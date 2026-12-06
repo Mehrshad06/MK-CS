@@ -1,0 +1,591 @@
+[
+  {
+    "id": "P01",
+    "year": 2026,
+    "doi": "10.1016/j.eswa.2025.130188",
+    "title": "A review of algorithms for surface defect detection in welds based on machine learning",
+    "journal": "Expert Systems with Applications",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0957417425038035",
+    "pdf": [
+      "https://www.sciencedirect.com/science/article/pii/S0957417425038035/pdfft"
+    ],
+    "folder": "book\\P01_A_review_of_algorithms_for_surface_defect_detection_in_welds_based_on_machine_learning",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0957417425038035"
+    },
+    "pdf_attempts": [
+      {
+        "status": "unavailable",
+        "error": "HTTP Error 403: Forbidden",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0957417425038035/pdfft"
+      }
+    ],
+    "metadata_status": "existing",
+    "read_status": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": false,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE",
+      "value": "Q1",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "page_count": null,
+    "sha256": null,
+    "needs_access_action": true
+  },
+  {
+    "id": "P02",
+    "year": 2026,
+    "doi": "10.1016/j.cie.2025.111725",
+    "title": "Deep learning approaches for weld defect detection: A comprehensive review of models, applications, and future directions",
+    "journal": "Computers & Industrial Engineering",
+    "url": "https://www.sciencedirect.com/science/article/pii/S036083522500871X",
+    "pdf": [
+      "https://www.sciencedirect.com/science/article/pii/S036083522500871X/pdfft"
+    ],
+    "folder": "book\\P02_Deep_learning_approaches_for_weld_defect_detection_A_comprehensive_review_of_models_applications_and",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://www.sciencedirect.com/science/article/pii/S036083522500871X"
+    },
+    "pdf_attempts": [
+      {
+        "status": "unavailable",
+        "error": "HTTP Error 403: Forbidden",
+        "url": "https://www.sciencedirect.com/science/article/pii/S036083522500871X/pdfft"
+      }
+    ],
+    "metadata_status": "existing",
+    "read_status": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": false,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "ENGINEERING, INDUSTRIAL",
+      "value": "Q1",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "page_count": null,
+    "sha256": null,
+    "needs_access_action": true
+  },
+  {
+    "id": "P03",
+    "year": 2025,
+    "doi": "10.3389/frobt.2025.1632417",
+    "title": "Application of convolutional neural networks for surface discontinuities detection in shielded metal arc welding process",
+    "journal": "Frontiers in Robotics and AI",
+    "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1632417/full",
+    "pdf": [
+      "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1632417/pdf",
+      "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1632417/pdf"
+    ],
+    "folder": "book\\P03_Application_of_convolutional_neural_networks_for_surface_discontinuities_detection_in_shielded_metal",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P03_Application_of_convolutional_neural_networks_for_surface_discontinuities_detection_in_shielded_metal\\publisher_page.html",
+      "bytes": 959091
+    },
+    "pdf_attempts": [
+      {
+        "status": "existing",
+        "path": "C:\\0Me\\AliMK\\book\\P03_Application_of_convolutional_neural_networks_for_surface_discontinuities_detection_in_shielded_metal\\article.pdf",
+        "bytes": 18406619
+      }
+    ],
+    "page_count": 20,
+    "text_extracted": true,
+    "metadata_status": "downloaded",
+    "read_status": "selected full-text methods/results/limitations reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": true,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "ROBOTICS",
+      "value": "Q2",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "sha256": "cb7964a59a5259ce349d59e6029721a9dea3d1eee5738cb85694650234fdcae5",
+    "needs_access_action": false,
+    "downloaded_pdf_source_url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1632417/pdf"
+  },
+  {
+    "id": "P04",
+    "year": 2024,
+    "doi": "10.1038/s41598-024-52451-3",
+    "title": "Research on surface defect detection algorithm of pipeline weld based on YOLOv7",
+    "journal": "Scientific Reports",
+    "url": "https://www.nature.com/articles/s41598-024-52451-3",
+    "pdf": [
+      "https://www.nature.com/articles/s41598-024-52451-3.pdf"
+    ],
+    "folder": "book\\P04_Research_on_surface_defect_detection_algorithm_of_pipeline_weld_based_on_YOLOv7",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P04_Research_on_surface_defect_detection_algorithm_of_pipeline_weld_based_on_YOLOv7\\publisher_page.html",
+      "bytes": 390774
+    },
+    "pdf_attempts": [
+      {
+        "status": "existing",
+        "path": "C:\\0Me\\AliMK\\book\\P04_Research_on_surface_defect_detection_algorithm_of_pipeline_weld_based_on_YOLOv7\\article.pdf",
+        "bytes": 4878692
+      }
+    ],
+    "page_count": 20,
+    "text_extracted": true,
+    "metadata_status": "downloaded",
+    "read_status": "selected full-text methods/results/limitations reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": true,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "MULTIDISCIPLINARY SCIENCES",
+      "value": "Q1",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "sha256": "cf571b2c933ef0fba82729fdbc8dec9ec3643b835bee4333faea45008e1de31e",
+    "needs_access_action": false,
+    "downloaded_pdf_source_url": "https://www.nature.com/articles/s41598-024-52451-3.pdf"
+  },
+  {
+    "id": "P05",
+    "year": 2024,
+    "doi": "10.1049/cim2.70005",
+    "title": "Welding defect detection with image processing on a custom small dataset: A comparative study",
+    "journal": "IET Collaborative Intelligent Manufacturing",
+    "url": "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/cim2.70005",
+    "pdf": [
+      "https://ietresearch.onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cim2.70005"
+    ],
+    "folder": "book\\P05_Welding_defect_detection_with_image_processing_on_a_custom_small_dataset_A_comparative_study",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/cim2.70005"
+    },
+    "pdf_attempts": [
+      {
+        "status": "unavailable",
+        "error": "HTTP Error 403: Forbidden",
+        "url": "https://ietresearch.onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cim2.70005"
+      }
+    ],
+    "metadata_status": "existing",
+    "read_status": "selected full-text methods/results/limitations reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": true,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "ENGINEERING, INDUSTRIAL",
+      "value": "Q3",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "page_count": 12,
+    "sha256": "a1fee5664c1010436ce73e6980d48cfd3cd1ec768ab954731fdf6efe7ede1194",
+    "needs_access_action": false,
+    "downloaded_pdf_source_url": "https://edit.elte.hu/server/api/core/bitstreams/750f852d-32e6-444c-98db-de6f78e843d1/content"
+  },
+  {
+    "id": "P06",
+    "year": 2024,
+    "doi": "10.1109/ACCESS.2024.3407019",
+    "title": "LoHi-WELD: A Novel Industrial Dataset for Weld Defect Detection and Classification, a Deep Learning Study, and Future Perspectives",
+    "journal": "IEEE Access",
+    "url": "https://github.com/SylvioBlock/LoHi-Weld",
+    "pdf": [
+      "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10540490"
+    ],
+    "folder": "book\\P06_LoHi_WELD_A_Novel_Industrial_Dataset_for_Weld_Defect_Detection_and_Classification_a_Deep_Learning_St",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P06_LoHi_WELD_A_Novel_Industrial_Dataset_for_Weld_Defect_Detection_and_Classification_a_Deep_Learning_St\\publisher_page.html",
+      "bytes": 272114
+    },
+    "pdf_attempts": [
+      {
+        "status": "unavailable",
+        "error": "HTTP Error 418: Unknown Code",
+        "url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10540490"
+      }
+    ],
+    "metadata_status": "existing",
+    "read_status": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": false,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+      "value": "Q2",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "page_count": null,
+    "sha256": null,
+    "needs_access_action": true
+  },
+  {
+    "id": "P07",
+    "year": 2026,
+    "doi": "10.1016/j.dib.2026.113408",
+    "title": "A high-resolution annotated image dataset for detection of surface-level defects in Shielded Metal Arc Welding (SMAW)",
+    "journal": "Data in Brief",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352340926009546",
+    "pdf": [
+      "https://www.sciencedirect.com/science/article/pii/S2352340926009546/pdfft"
+    ],
+    "folder": "book\\P07_A_high_resolution_annotated_image_dataset_for_detection_of_surface_level_defects_in_Shielded_Metal_A",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352340926009546"
+    },
+    "pdf_attempts": [
+      {
+        "status": "unavailable",
+        "error": "HTTP Error 403: Forbidden",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352340926009546/pdfft"
+      }
+    ],
+    "metadata_status": "existing",
+    "read_status": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": false,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "MULTIDISCIPLINARY SCIENCES",
+      "value": "Q3",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "page_count": null,
+    "sha256": null,
+    "needs_access_action": true
+  },
+  {
+    "id": "P08",
+    "year": 2023,
+    "doi": "10.1016/j.engstruct.2023.116580",
+    "title": "Semi-supervised transfer learning-based automatic weld defect detection and visual inspection",
+    "journal": "Engineering Structures",
+    "url": "https://doi.org/10.1016/j.engstruct.2023.116580",
+    "pdf": [],
+    "folder": "book\\P08_Semi_supervised_transfer_learning_based_automatic_weld_defect_detection_and_visual_inspection",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P08_Semi_supervised_transfer_learning_based_automatic_weld_defect_detection_and_visual_inspection\\publisher_page.html",
+      "bytes": 2708
+    },
+    "pdf_attempts": [],
+    "metadata_status": "existing",
+    "read_status": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": false,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "ENGINEERING, CIVIL",
+      "value": "Q1",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "page_count": null,
+    "sha256": null,
+    "needs_access_action": true
+  },
+  {
+    "id": "P09",
+    "year": 2025,
+    "doi": "10.3390/s25206314",
+    "title": "DEIM-SFA: A Multi-Module Enhanced Model for Accurate Detection of Weld Surface Defects",
+    "journal": "Sensors",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567865/",
+    "pdf": [
+      "https://www.mdpi.com/10.3390/s25206314/pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567865/pdf/sensors-25-06314.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567865/pdf/sensors-25-06314.pdf"
+    ],
+    "folder": "book\\P09_DEIM_SFA_A_Multi_Module_Enhanced_Model_for_Accurate_Detection_of_Weld_Surface_Defects",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P09_DEIM_SFA_A_Multi_Module_Enhanced_Model_for_Accurate_Detection_of_Weld_Surface_Defects\\publisher_page.html",
+      "bytes": 234410
+    },
+    "pdf_attempts": [
+      {
+        "status": "existing",
+        "path": "C:\\0Me\\AliMK\\book\\P09_DEIM_SFA_A_Multi_Module_Enhanced_Model_for_Accurate_Detection_of_Weld_Surface_Defects\\article.pdf",
+        "bytes": 3885509
+      }
+    ],
+    "page_count": 21,
+    "text_extracted": true,
+    "metadata_status": "existing",
+    "read_status": "selected full-text methods/results/limitations reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": true,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "INSTRUMENTS & INSTRUMENTATION",
+      "value": "Q2",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "sha256": "486f56e768811a3b8f8d445b833cae767cffd1401b0bfb748abeda4d3b137e25",
+    "needs_access_action": false,
+    "downloaded_pdf_source_url": "https://mdpi-res.com/d_attachment/sensors/sensors-25-06314/article_deploy/sensors-25-06314.pdf"
+  },
+  {
+    "id": "P10",
+    "year": 2026,
+    "doi": "10.3390/ma19214534",
+    "title": "CAEFRER-YOLO11: An Adaptive Feature Refinement-Based Hybrid Model and Dataset for Weld Defect Detection",
+    "journal": "Materials",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763784/",
+    "pdf": [
+      "https://www.mdpi.com/10.3390/ma19214534/pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763784/pdf/materials-19-04534.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763784/pdf/materials-19-04534.pdf"
+    ],
+    "folder": "book\\P10_CAEFRER_YOLO11_An_Adaptive_Feature_Refinement_Based_Hybrid_Model_and_Dataset_for_Weld_Defect_Detecti",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P10_CAEFRER_YOLO11_An_Adaptive_Feature_Refinement_Based_Hybrid_Model_and_Dataset_for_Weld_Defect_Detecti\\publisher_page.html",
+      "bytes": 290774
+    },
+    "pdf_attempts": [
+      {
+        "status": "unavailable",
+        "error": "HTTP Error 403: Forbidden",
+        "url": "https://www.mdpi.com/10.3390/ma19214534/pdf"
+      },
+      {
+        "status": "unavailable",
+        "error": "Response is not PDF: text/html; charset=utf-8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763784/pdf/materials-19-04534.pdf"
+      },
+      {
+        "status": "unavailable",
+        "error": "Response is not PDF: text/html; charset=utf-8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763784/pdf/materials-19-04534.pdf"
+      }
+    ],
+    "metadata_status": "existing",
+    "read_status": "selected full-text methods/results/limitations reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": true,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "METALLURGY & METALLURGICAL ENGINEERING",
+      "value": "Q2",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "page_count": 22,
+    "sha256": "1742d48ef14aad449f95a84bfaf8f7653f5077319399409d4c3bcb75e7fa7374",
+    "needs_access_action": false,
+    "downloaded_pdf_source_url": "https://mdpi-res.com/d_attachment/materials/materials-19-04534/article_deploy/materials-19-04534.pdf"
+  },
+  {
+    "id": "P11",
+    "year": 2024,
+    "doi": "10.1007/s10462-024-10956-3",
+    "title": "Surface defect inspection of industrial products with object detection deep networks: a systematic review",
+    "journal": "Artificial Intelligence Review",
+    "url": "https://link.springer.com/article/10.1007/s10462-024-10956-3",
+    "pdf": [
+      "https://link.springer.com/content/pdf/10.1007/s10462-024-10956-3.pdf"
+    ],
+    "folder": "book\\P11_Surface_defect_inspection_of_industrial_products_with_object_detection_deep_networks_a_systematic_re",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P11_Surface_defect_inspection_of_industrial_products_with_object_detection_deep_networks_a_systematic_re\\publisher_page.html",
+      "bytes": 653344
+    },
+    "pdf_attempts": [
+      {
+        "status": "existing",
+        "path": "C:\\0Me\\AliMK\\book\\P11_Surface_defect_inspection_of_industrial_products_with_object_detection_deep_networks_a_systematic_re\\article.pdf",
+        "bytes": 4247252
+      }
+    ],
+    "page_count": 48,
+    "text_extracted": true,
+    "metadata_status": "downloaded",
+    "read_status": "selected full-text methods/results/limitations reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": true,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE",
+      "value": "Q1",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "sha256": "94ead672e06b13697dde1b0cad889f734840ccda7d5a7c6f1a7b9adb03f9b3a1",
+    "needs_access_action": false,
+    "downloaded_pdf_source_url": "https://link.springer.com/content/pdf/10.1007/s10462-024-10956-3.pdf"
+  },
+  {
+    "id": "P12",
+    "year": 2024,
+    "doi": "10.48550/arXiv.2409.02290",
+    "title": "Unsupervised Welding Defect Detection Using Audio And Video",
+    "journal": "arXiv preprint",
+    "url": "https://arxiv.org/abs/2409.02290",
+    "pdf": [
+      "https://arxiv.org/pdf/2409.02290"
+    ],
+    "folder": "book\\P12_Unsupervised_Welding_Defect_Detection_Using_Audio_And_Video",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P12_Unsupervised_Welding_Defect_Detection_Using_Audio_And_Video\\publisher_page.html",
+      "bytes": 41201
+    },
+    "pdf_attempts": [
+      {
+        "status": "existing",
+        "path": "C:\\0Me\\AliMK\\book\\P12_Unsupervised_Welding_Defect_Detection_Using_Audio_And_Video\\article.pdf",
+        "bytes": 1436792
+      }
+    ],
+    "page_count": 21,
+    "text_extracted": true,
+    "metadata_status": "unavailable",
+    "read_status": "selected full-text methods/results/limitations reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": true,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "preprint",
+      "value": "not_applicable",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "sha256": "b7c0cfae7777b9bd82c8e2c63313c3d0bd0fc48dfa16308d955818af7b8e1054",
+    "needs_access_action": false,
+    "downloaded_pdf_source_url": "https://arxiv.org/pdf/2409.02290"
+  },
+  {
+    "id": "P13",
+    "year": 2026,
+    "doi": "10.1038/s41598-026-41568-2",
+    "title": "An improved lightweight YOLOv11 algorithm for weld surface defect detection",
+    "journal": "Scientific Reports",
+    "url": "https://www.nature.com/articles/s41598-026-41568-2",
+    "pdf": [
+      "https://www.nature.com/articles/s41598-026-41568-2.pdf"
+    ],
+    "folder": "book\\P13_An_improved_lightweight_YOLOv11_algorithm_for_weld_surface_defect_detection",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P13_An_improved_lightweight_YOLOv11_algorithm_for_weld_surface_defect_detection\\publisher_page.html",
+      "bytes": 21448
+    },
+    "pdf_attempts": [
+      {
+        "status": "unavailable",
+        "error": "HTTP Error 404: Not Found",
+        "url": "https://www.nature.com/articles/s41598-026-44962-w.pdf"
+      }
+    ],
+    "metadata_status": "downloaded",
+    "read_status": "selected full-text methods/results/limitations reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "pdf_downloaded": true,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "MULTIDISCIPLINARY SCIENCES",
+      "value": "Q1",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "page_count": 16,
+    "sha256": "165ba51690e8a7ec8cd17dfce9c3f4119e019a3b4cab7019131d4377eb869f37",
+    "needs_access_action": false,
+    "downloaded_pdf_source_url": "https://www.nature.com/articles/s41598-026-41568-2.pdf"
+  },
+  {
+    "id": "P14",
+    "year": 2025,
+    "doi": "10.3390/s25030664",
+    "title": "Aluminum Reservoir Welding Surface Defect Detection Method Based on Three-Dimensional Vision",
+    "journal": "Sensors",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11820009/",
+    "pdf": [
+      "https://mdpi-res.com/d_attachment/sensors/sensors-25-00664/article_deploy/sensors-25-00664.pdf"
+    ],
+    "folder": "book\\P14_Aluminum_Reservoir_Welding_Surface_Defect_Detection_Method_Based_on_Three_Dimensional_Vision",
+    "accessed": "2026-12-06",
+    "page_status": {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P14_Aluminum_Reservoir_Welding_Surface_Defect_Detection_Method_Based_on_Three_Dimensional_Vision\\publisher_page.html",
+      "bytes": 21450
+    },
+    "pdf_attempts": [],
+    "read_status": "selected full-text methods/results/limitations reviewed",
+    "quartile_status": "unverified; do not infer Q1 from impact factor",
+    "metadata_status": "downloaded",
+    "pdf_downloaded": true,
+    "quartile": {
+      "system": "JCR JIF quartile",
+      "data_year": 2024,
+      "release": "June 2025",
+      "category": "INSTRUMENTS & INSTRUMENTATION",
+      "value": "Q2",
+      "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+      "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+    },
+    "page_count": 19,
+    "sha256": "e0035914eaee9e8aa06b0265f0b6b0253f25d67438bd699dd131aeb820a5a96c",
+    "needs_access_action": false,
+    "downloaded_pdf_source_url": "https://mdpi-res.com/d_attachment/sensors/sensors-25-00664/article_deploy/sensors-25-00664.pdf"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "id": "P03",
+  "year": 2025,
+  "doi": "10.3389/frobt.2025.1632417",
+  "title": "Application of convolutional neural networks for surface discontinuities detection in shielded metal arc welding process",
+  "journal": "Frontiers in Robotics and AI",
+  "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1632417/full",
+  "pdf": [
+    "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1632417/pdf",
+    "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1632417/pdf"
+  ],
+  "folder": "book\\P03_Application_of_convolutional_neural_networks_for_surface_discontinuities_detection_in_shielded_metal",
+  "accessed": "2026-12-06",
+  "page_status": {
+    "status": "existing",
+    "path": "C:\\0Me\\AliMK\\book\\P03_Application_of_convolutional_neural_networks_for_surface_discontinuities_detection_in_shielded_metal\\publisher_page.html",
+    "bytes": 959091
+  },
+  "pdf_attempts": [
+    {
+      "status": "existing",
+      "path": "C:\\0Me\\AliMK\\book\\P03_Application_of_convolutional_neural_networks_for_surface_discontinuities_detection_in_shielded_metal\\article.pdf",
+      "bytes": 18406619
+    }
+  ],
+  "page_count": 20,
+  "text_extracted": true,
+  "metadata_status": "downloaded",
+  "read_status": "selected full-text methods/results/limitations reviewed",
+  "quartile_status": "unverified; do not infer Q1 from impact factor",
+  "pdf_downloaded": true,
+  "quartile": {
+    "system": "JCR JIF quartile",
+    "data_year": 2024,
+    "release": "June 2025",
+    "category": "ROBOTICS",
+    "value": "Q2",
+    "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+    "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+  },
+  "sha256": "cb7964a59a5259ce349d59e6029721a9dea3d1eee5738cb85694650234fdcae5",
+  "needs_access_action": false,
+  "downloaded_pdf_source_url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1632417/pdf"
+}

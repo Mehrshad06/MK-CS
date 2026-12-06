@@ -1,0 +1,13 @@
+field,meaning
+id,Stable inventory image identifier; not a physical specimen ID
+sha256,Content identity; different bytes may still depict the same specimen
+group_id,Reconstructed source-photo group or conservative acquisition proxy
+grouping_level,Evidence level; physical specimen identity is unverified
+is_original_rendering,"SMAW content appears under an orig/Original alias; still a processed tile, not necessarily a raw photograph"
+eligible_for_detection,"Usable for the scoped internal benchmark under documented limitations, not certification for deployment"
+baseline_subset,Original renderings only; excludes augmented copies and review/auxiliary samples
+class_id,Cohort-specific benchmark class ID; nullable for auxiliary vocabularies
+source_xyxy,Unchanged original box coordinates
+xyxy,Derived clipped/validated coordinates in original cropped pixels
+split,Frozen group allocation; excluded records are not training negatives
+quality_percent,Always null; no validated ground-truth target exists

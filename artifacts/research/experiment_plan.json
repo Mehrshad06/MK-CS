@@ -1,0 +1,228 @@
+[
+  {
+    "id": "E01",
+    "priority": 1,
+    "model": "YOLO11n",
+    "purpose": "Small reproducible detection baseline",
+    "ablation": "Original processed tiles only; standard train-only online augmentation",
+    "sources": [
+      "P03",
+      "P05",
+      "P06",
+      "P07",
+      "P13"
+    ],
+    "status": "planned_not_trained",
+    "seeds": [
+      17,
+      42,
+      101
+    ],
+    "cohorts": [
+      "smaw",
+      "lohi"
+    ],
+    "primary_metric": "mAP50:95",
+    "threshold_selection": "validation_only",
+    "test_usage": "final_evaluation_once_after_configuration_freeze"
+  },
+  {
+    "id": "E02",
+    "priority": 2,
+    "model": "YOLO11s",
+    "purpose": "Capacity versus compute",
+    "ablation": "Same data, image size, seeds, epochs and optimizer as E01",
+    "sources": [
+      "P11",
+      "P13"
+    ],
+    "status": "planned_not_trained",
+    "seeds": [
+      17,
+      42,
+      101
+    ],
+    "cohorts": [
+      "smaw",
+      "lohi"
+    ],
+    "primary_metric": "mAP50:95",
+    "threshold_selection": "validation_only",
+    "test_usage": "final_evaluation_once_after_configuration_freeze"
+  },
+  {
+    "id": "E03",
+    "priority": 3,
+    "model": "RT-DETR-L",
+    "purpose": "Architecture-family comparator",
+    "ablation": "Budget-matched comparator; report actual convergence and memory",
+    "sources": [
+      "P02",
+      "P09",
+      "P10"
+    ],
+    "status": "planned_not_trained",
+    "seeds": [
+      17,
+      42,
+      101
+    ],
+    "cohorts": [
+      "smaw",
+      "lohi"
+    ],
+    "primary_metric": "mAP50:95",
+    "threshold_selection": "validation_only",
+    "test_usage": "final_evaluation_once_after_configuration_freeze"
+  },
+  {
+    "id": "E04",
+    "priority": 4,
+    "model": "Best validation baseline",
+    "purpose": "Small-object resolution",
+    "ablation": "640 versus960 letterboxed input; source pixels unchanged",
+    "sources": [
+      "P04",
+      "P06",
+      "P09",
+      "P11"
+    ],
+    "status": "planned_not_trained",
+    "seeds": [
+      17,
+      42,
+      101
+    ],
+    "cohorts": [
+      "smaw",
+      "lohi"
+    ],
+    "primary_metric": "mAP50:95",
+    "threshold_selection": "validation_only",
+    "test_usage": "final_evaluation_once_after_configuration_freeze"
+  },
+  {
+    "id": "E05",
+    "priority": 5,
+    "model": "Best validation baseline",
+    "purpose": "Augmentation contribution",
+    "ablation": "Online only versus source offline augmentation added to train groups only",
+    "sources": [
+      "P03",
+      "P07"
+    ],
+    "status": "planned_not_trained",
+    "seeds": [
+      17,
+      42,
+      101
+    ],
+    "cohorts": [
+      "smaw",
+      "lohi"
+    ],
+    "primary_metric": "mAP50:95",
+    "threshold_selection": "validation_only",
+    "test_usage": "final_evaluation_once_after_configuration_freeze"
+  },
+  {
+    "id": "E06",
+    "priority": 6,
+    "model": "Best validation baseline",
+    "purpose": "Class imbalance",
+    "ablation": "One sampling/loss change at a time; rare-class recall and false positives",
+    "sources": [
+      "P05",
+      "P09"
+    ],
+    "status": "planned_not_trained",
+    "seeds": [
+      17,
+      42,
+      101
+    ],
+    "cohorts": [
+      "smaw",
+      "lohi"
+    ],
+    "primary_metric": "mAP50:95",
+    "threshold_selection": "validation_only",
+    "test_usage": "final_evaluation_once_after_configuration_freeze"
+  },
+  {
+    "id": "E07",
+    "priority": 7,
+    "model": "One module only",
+    "purpose": "Explainable incremental architecture study",
+    "ablation": "Add multiscale/attention only if failure analysis motivates it",
+    "sources": [
+      "P04",
+      "P09",
+      "P10"
+    ],
+    "status": "planned_not_trained",
+    "seeds": [
+      17,
+      42,
+      101
+    ],
+    "cohorts": [
+      "smaw",
+      "lohi"
+    ],
+    "primary_metric": "mAP50:95",
+    "threshold_selection": "validation_only",
+    "test_usage": "final_evaluation_once_after_configuration_freeze"
+  },
+  {
+    "id": "E08",
+    "priority": 8,
+    "model": "Chosen checkpoint",
+    "purpose": "Deployment robustness",
+    "ablation": "Group bootstrap CIs; lighting/blur challenge; latency and VRAM",
+    "sources": [
+      "P01",
+      "P03",
+      "P11",
+      "P13"
+    ],
+    "status": "planned_not_trained",
+    "seeds": [
+      17,
+      42,
+      101
+    ],
+    "cohorts": [
+      "smaw",
+      "lohi"
+    ],
+    "primary_metric": "mAP50:95",
+    "threshold_selection": "validation_only",
+    "test_usage": "final_evaluation_once_after_configuration_freeze"
+  },
+  {
+    "id": "E09",
+    "priority": 3,
+    "model": "YOLO26n/s",
+    "purpose": "Current supported small-detector comparator",
+    "ablation": "Same frozen data and budget; evaluate the default training recipe separately from optimizer-matched comparison",
+    "sources": [
+      "P11",
+      "P13",
+      "official_YOLO26_docs_2026-12-06"
+    ],
+    "status": "planned_not_trained",
+    "seeds": [
+      17,
+      42,
+      101
+    ],
+    "cohorts": [
+      "smaw",
+      "lohi"
+    ],
+    "primary_metric": "mAP50:95",
+    "threshold_selection": "validation_only",
+    "test_usage": "final_evaluation_once_after_configuration_freeze"
+  }
+]

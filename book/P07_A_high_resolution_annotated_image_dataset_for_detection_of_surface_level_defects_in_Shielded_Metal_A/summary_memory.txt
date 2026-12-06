@@ -1,0 +1,14 @@
+P07 | A high-resolution annotated image dataset for detection of surface-level defects in Shielded Metal Arc Welding (SMAW)
+DOI: 10.1016/j.dib.2026.113408
+Journal: Data in Brief | publication year: 2026
+PDF locally present: False | read status: abstract/metadata/repository or dataset card only; NOT full-text reviewed
+JCR2024 JIF quartile: Q3; category: MULTIDISCIPLINARY SCIENCES. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Reviewed: publisher abstract/description and Mendeley dataset card; full article PDF inaccessible.
+2026 SMAW surface dataset on SS45 medium-carbon steel. Source card: 71 original high-resolution smartphone images; 448 processed/tiled samples, training358/test90; augmentation yields3580 training images and five folds. These are NOT thousands of independent welds.
+Three labels: spatter, slag inclusion, undercut. Certified welding inspector reviewed source images; COCO annotations. Fixed15cm, perpendicular50MP camera and ambient lighting.
+Dataset DOI 10.17632/f7j76vz53p.1, CC BY4.0. Public API folder traversal/pagination retrieved18001 file occurrences; deduplication by SHA256 yielded3263 images plus11 distinct COCO JSON files. All unique files downloaded/hash-checked. Read smaw_import_report.json for annotation variants and fold leakage; these counts do not equal independent welds. Related71-image Zenodo candidate not assumed byte-identical.
+Crossref/publisher publication timing differs (metadata August vs publisher online November); retain year2026, do not assert reconciled month.
+Local audit:102/133/127/132/118 exact-pixel hash leakages across published fold partitions1-5; zero differing annotation sets for identical pixels. Split anew by original photograph/specimen BEFORE tiling/augmentation.725 boxes exceed640px boundary by less than0.5px; retain originals, review before training.
+خلاصه: ۳۵۸۰ عکس افزوده معادل ۳۵۸۰ قطعه مستقل نیست.

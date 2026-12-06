@@ -1,0 +1,4 @@
+integrity_check=ok
+foreign_key_errors=0
+image_rows=6673
+manifest_rows=6673

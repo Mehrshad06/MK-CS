@@ -1,0 +1,13 @@
+P02 | Deep learning approaches for weld defect detection: A comprehensive review of models, applications, and future directions
+DOI: 10.1016/j.cie.2025.111725
+Journal: Computers & Industrial Engineering | publication year: 2026
+PDF locally present: False | read status: abstract/metadata/repository or dataset card only; NOT full-text reviewed
+JCR2024 JIF quartile: Q1; category: ENGINEERING, INDUSTRIAL. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Scope reviewed: publisher abstract/highlights and Crossref; full text unavailable.
+Focus: AI weld-defect classification/detection/segmentation, CNN and attention/Transformer/hybrid architectures, deployment efficiency, dataset comparability and evaluation gaps. Search coverage in publisher preview extends through April 2025 despite 2026 issue date.
+Use: broad research map, not evidence that any architecture solves arbitrary smartphone images.
+Do not conflate an internal-defect X-ray benchmark with a completed-weld RGB photograph. Published mAP/accuracy are conditional on labels, split and modality.
+Next: inspect full systematic-search criteria, included studies, and modality-specific comparison tables when accessible.
+خلاصه: راهنمای مرور حوزه؛ فعلاً یادداشت مبتنی بر چکیده و اطلاعات ناشر است.

@@ -1,0 +1,138 @@
+{
+  "format": "gzip-original-bytes-v1",
+  "files": [
+    {
+      "path": "artifacts/evaluation/baseline_20261206_lohi/test/predictions.coco.json",
+      "bundle": "artifacts__evaluation__baseline_20261206_lohi__test__predictions.coco.json.gz",
+      "bytes": 12334756,
+      "sha256": "457515f4c3030650da8999569fcdf65269bbb2948638ed41aa56e9e04ad27254",
+      "compressed_sha256": "ed0154ba02b1957201b9d1b38c0b2d08dd06a6669b84a87d3ae4e3ad65579ea2"
+    },
+    {
+      "path": "artifacts/evaluation/baseline_20261206_lohi/train/predictions.coco.json",
+      "bundle": "artifacts__evaluation__baseline_20261206_lohi__train__predictions.coco.json.gz",
+      "bytes": 31744712,
+      "sha256": "18cab404802c6079467446d878e5c27c36c270225ec2e2e5c1d681eb72bfd28b",
+      "compressed_sha256": "90a87a3919ed7f44b31278dcca25f52a6b93fd8c439dae19848f6acf882f299a"
+    },
+    {
+      "path": "artifacts/evaluation/baseline_20261206_lohi/val/predictions.coco.json",
+      "bundle": "artifacts__evaluation__baseline_20261206_lohi__val__predictions.coco.json.gz",
+      "bytes": 9370153,
+      "sha256": "31885d4d28ea1fd4f59865be1dbbd6f336f734f10143fa251b6c5d0fc9bcef7b",
+      "compressed_sha256": "2582252525faf6795233ae1ed93a8993ecc1df7f6134d4c44cd04fd9a5325e5b"
+    },
+    {
+      "path": "artifacts/evaluation/baseline_20261206_smaw/train/predictions.coco.json",
+      "bundle": "artifacts__evaluation__baseline_20261206_smaw__train__predictions.coco.json.gz",
+      "bytes": 2655924,
+      "sha256": "256dcadc806941ce580a04a7e7ddb9344ca8d02fc12027d3472dffdcdb04c17b",
+      "compressed_sha256": "ae41e5fc30e36323c9dc4d1da067d975b2ccabae8f885114732af3c169dbbd71"
+    },
+    {
+      "path": "data/curated/v1/images.csv",
+      "bundle": "data__curated__v1__images.csv.gz",
+      "bytes": 2803180,
+      "sha256": "0805a163ab8d31d0932d73a198e455edb38b94148919b2b8c70372673ba20da3",
+      "compressed_sha256": "49ede453fac33046592f8a2c79409d85e7d9bac6bdd2721a02b1ad0fbf5b1bf2"
+    },
+    {
+      "path": "data/curated/v1/manifest.jsonl",
+      "bundle": "data__curated__v1__manifest.jsonl.gz",
+      "bytes": 20417591,
+      "sha256": "d2bb5b22b4d4aaac7be82a7ca856b6d3e16e7a9622d6b73b20e1670dd6172ef0",
+      "compressed_sha256": "f08f522894e264d2dbbba8c4b4fff2c4d244660400b0f98c8011f33bbe319d48"
+    },
+    {
+      "path": "data/curated/v1/objects.csv",
+      "bundle": "data__curated__v1__objects.csv.gz",
+      "bytes": 5160562,
+      "sha256": "5449dadab0685cff70749edf8b029d0381774229e0fe15747d85fa4fb54c5606",
+      "compressed_sha256": "a3089a61b8102cf7ce00c23ccb2443cc5540c405d216d2a7bb4842e77b46a357"
+    },
+    {
+      "path": "data/curated/v1/weld_catalog.sqlite",
+      "bundle": "data__curated__v1__weld_catalog.sqlite.gz",
+      "bytes": 18092032,
+      "sha256": "b44e66b870618918a1274e59dbd0be876253e22cf1726c851eee47ecc0b5fe26",
+      "compressed_sha256": "d7f7195f8bfaaba81704ce5b24c3bb180c8779e22a131a427b0f77bbce409e16"
+    },
+    {
+      "path": "data/curated/v2/image_metrics.csv",
+      "bundle": "data__curated__v2__image_metrics.csv.gz",
+      "bytes": 2205753,
+      "sha256": "17c8139c4842624fa12f56b827ac0d7ef70f5fb5f5fa146c02450205503a7fce",
+      "compressed_sha256": "0b6fd8868572dcace03fa5e7fce163eed3e006d80ba0795dd33ede6621780838"
+    },
+    {
+      "path": "data/curated/v2/images.csv",
+      "bundle": "data__curated__v2__images.csv.gz",
+      "bytes": 4272353,
+      "sha256": "ba2b3bc9c20e586e5e4470c5d4ad0186dc4dbaf43cf5ce6b1b927b62a6ad112b",
+      "compressed_sha256": "4777b90be6d995363cf09c92d7874f287fdbe0ec6506c2419706a339da6385ca"
+    },
+    {
+      "path": "data/curated/v2/manifest.jsonl",
+      "bundle": "data__curated__v2__manifest.jsonl.gz",
+      "bytes": 28679673,
+      "sha256": "d8f27c6f8f40351ff6e305a15bda1133c9c0ee510247d83beccfe7454ebfc9d9",
+      "compressed_sha256": "90ecc13c83708b46e4fc2e253405e529b0c4a8f21dcf8b047c4a7c33abcd9dd3"
+    },
+    {
+      "path": "data/curated/v2/objects.csv",
+      "bundle": "data__curated__v2__objects.csv.gz",
+      "bytes": 7105173,
+      "sha256": "bb0bbcc259c27cf6376933b1c3e8a49d57fa6b827d619ba8ff8e0bd2ee490b34",
+      "compressed_sha256": "75a178749788127bf7a7cd296394106487d8521032f551f1036fbfc0de4a1a6c"
+    },
+    {
+      "path": "data/curated/v2/weld_catalog.sqlite",
+      "bundle": "data__curated__v2__weld_catalog.sqlite.gz",
+      "bytes": 25255936,
+      "sha256": "d40f16bf544698175d2fb32f2ac6e6556d60839a35a0025fe9ede9951e9394ac",
+      "compressed_sha256": "14a4bd6e6c1650736211d5d299b18df48e6989cc6f02196e517da113f23199b4"
+    },
+    {
+      "path": "data/exports/v1/lohi_originals/train.coco.json",
+      "bundle": "data__exports__v1__lohi_originals__train.coco.json.gz",
+      "bytes": 3287546,
+      "sha256": "48327cb87c66488a73c798ffcde5ffac8f7228df6230b6418627d58c31f5f84e",
+      "compressed_sha256": "1c95a1963b969e76340d51e1ade8db2a02db3cea0cb1eecac238ea8c1bb60e31"
+    },
+    {
+      "path": "data/exports/v2/lohi_originals/train.coco.json",
+      "bundle": "data__exports__v2__lohi_originals__train.coco.json.gz",
+      "bytes": 3287546,
+      "sha256": "e11832bc4dbc03755d45e32677d1155e3a82a258ac5adc50f52219c4be87f705",
+      "compressed_sha256": "bcc569dc6b62190a21c3ccd4c9ab1f410c0c162620541ec862732749c9d1d120"
+    },
+    {
+      "path": "data/manifests/hwd_inventory.jsonl",
+      "bundle": "data__manifests__hwd_inventory.jsonl.gz",
+      "bytes": 5542311,
+      "sha256": "e65634864f2da47082d5b096a82a36d26d95d42b7bab78da62524061082e82ab",
+      "compressed_sha256": "ee14825c8093b9c578c0d596744ac911c8ed71b537b122cf151da6cf2b401b61"
+    },
+    {
+      "path": "data/manifests/images.csv",
+      "bundle": "data__manifests__images.csv.gz",
+      "bytes": 2298844,
+      "sha256": "587d1b22a96529e633198a72a1600a5176a074bc27af5432b615e9a549bc963d",
+      "compressed_sha256": "87ba8515c4cb8163e416c779ea122895939c5474cc9021d9581b01ca2547a79e"
+    },
+    {
+      "path": "data/manifests/unified_manifest.jsonl",
+      "bundle": "data__manifests__unified_manifest.jsonl.gz",
+      "bytes": 21110510,
+      "sha256": "64003815f5dc594ed23eb6d5bd83bc9d9cf554df2e89b251db639354de949209",
+      "compressed_sha256": "41937e16abb4097e828abea87624c6fd47de07f10887e92fc9cc7a34e204c0fe"
+    },
+    {
+      "path": "data/weld_catalog.sqlite",
+      "bundle": "data__weld_catalog.sqlite.gz",
+      "bytes": 37261312,
+      "sha256": "a07ac83543016b841512444dee5e060b22385f99c2feffe18578ae3072909e91",
+      "compressed_sha256": "62c875af1aefd1b5259f420f6e28d75532f45fcefc12f710a62eb8ced7344d5d"
+    }
+  ]
+}

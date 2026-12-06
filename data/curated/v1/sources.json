@@ -1,0 +1,47 @@
+[
+  {
+    "id": "D01_HWD",
+    "url": "https://doi.org/10.5281/zenodo.23468201",
+    "paper": "P10",
+    "license": "CC BY4.0 as advertised; WDD upstream provenance still needs review",
+    "scope": "3510 hybrid phone/frame images, mixed materials ST37/Hardox450/aluminum; per-image metal unknown",
+    "status": "metadata_only; ZIP endpoints403",
+    "imported_images": 0
+  },
+  {
+    "id": "D02_EngineeringStructures256",
+    "url": "https://github.com/Dk726/Weld-defect-dataset",
+    "paper": "P08",
+    "license": "no explicit dataset licence found; citation request alone is not a licence",
+    "scope": "100256px photographs and100 masks; material/process/mask semantics unknown",
+    "status": "downloaded",
+    "imported_images": 100
+  },
+  {
+    "id": "D03_SmallMAG",
+    "url": "https://github.com/szbela87/welding",
+    "paper": "P05",
+    "license": "repository code GPL3; dataset-specific scope pending confirmation",
+    "scope": "S355 MAG135 fillet-weld specimens; prepared section views, not assumed phone surface images",
+    "status": "downloaded",
+    "imported_images": 288
+  },
+  {
+    "id": "D04_LoHiWELD",
+    "url": "https://github.com/SylvioBlock/LoHi-Weld",
+    "paper": "P06",
+    "license": "author README expressly permits research and commercial use with citation",
+    "scope": "3022 canonical industrial MAG bead images; metal grade not supplied",
+    "status": "downloaded",
+    "imported_images": 3022
+  },
+  {
+    "id": "D05_SMAW_SS45",
+    "url": "https://data.mendeley.com/datasets/f7j76vz53p/1",
+    "paper": "P07",
+    "license": "CC BY4.0",
+    "scope": "SS45 SMAW processed tiles and augmented images; source reports71 original photographs, not thousands of independent welds",
+    "status": "downloaded_unique_files",
+    "imported_images": 3263
+  }
+]

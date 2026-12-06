@@ -1,0 +1,12 @@
+P12 | Unsupervised Welding Defect Detection Using Audio And Video
+DOI: 10.48550/arXiv.2409.02290
+Journal: arXiv preprint | publication year: 2024
+PDF locally present: True | read status: selected full-text methods/results/limitations reviewed
+JCR2024 JIF quartile: not_applicable; category: preprint. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Reviewed: abstract, section2 data collection/limitations, section5 conclusions.
+2024 arXiv preprint, not a Q1 journal paper. More than4000 robotic GMAW runs; FE410/BSK46 steels, audio and video captured DURING welding. Unsupervised anomaly models trained on good runs;11 defect types at evaluation.
+Multimodal mean ROC-AUC=.92 reported. This metric is not mAP, quality percentage or a post-weld phone-photo result. Defects were induced intentionally; distribution differs from natural faults.
+Use: future multimodal/in-process extension, not current RGB-photo training pool. Keep run-level sequences together if ever importing video frames.
+خلاصه: صوت‌وتصویر حین جوشکاری است و باید از دیتاست عکس جوش تمام‌شده جدا بماند.

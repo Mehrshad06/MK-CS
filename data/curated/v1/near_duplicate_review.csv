@@ -1,0 +1,2 @@
+image_a,image_b,phash_distance,dhash_distance,cross_split,split_a,split_b,status,review_decision,reviewer,rationale
+D04_LoHiWELD_high_resolution_welds_26_60,D04_LoHiWELD_high_resolution_welds_27_361,4,5,True,train,test,similarity_candidate_not_confirmed_duplicate,visually_distinct_surface_details,Codex_visual_review_2026-12-06,Both full-resolution images inspected: different left-end cavities and surface ripples; no identical image or simple rescaling evident. This does not certify distinct physical specimens. No groups or labels changed.

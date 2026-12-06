@@ -1,0 +1,309 @@
+{
+  "version": "0.1",
+  "date": "2026-12-06",
+  "scope": "Extensible taxonomy of major metal-welding families; not an exhaustive list of every process variant or ISO code. No claim of image coverage for empty folders.",
+  "processes": {
+    "fusion/arc/SMAW_111": "الکترود دستی پوشش‌دار؛ SMAW / MMA / Stick",
+    "fusion/arc/GMAW/MIG_131": "سیم مصرفی با گاز خنثی",
+    "fusion/arc/GMAW/MAG_135": "سیم توپر با گاز فعال",
+    "fusion/arc/GTAW_TIG_141": "الکترود تنگستن غیرمصرفی؛ TIG / GTAW",
+    "fusion/arc/FCAW/self_shielded_114": "سیم توپودری خودمحافظ",
+    "fusion/arc/FCAW/gas_shielded_136": "سیم توپودری با گاز فعال",
+    "fusion/arc/SAW/single_wire_121": "جوش زیرپودری تک‌سیم",
+    "fusion/arc/SAW/tubular_cored_125": "جوش زیرپودری با الکترود توپودری",
+    "fusion/arc/PAW_15": "جوش قوس پلاسما",
+    "fusion/arc/stud": "جوش گلمیخی قوسی",
+    "fusion/arc/electrogas": "جوش الکتروگاز",
+    "fusion/electroslag": "جوش الکترواسلگ",
+    "fusion/gas/oxyfuel": "جوش اکسی‌سوخت از جمله اکسی‌استیلن",
+    "fusion/beam/laser_LBW": "جوش پرتو لیزر",
+    "fusion/beam/electron_EBW": "جوش پرتو الکترونی",
+    "fusion/aluminothermic": "جوش ترمیت",
+    "resistance/spot_RSW": "جوش مقاومتی نقطه‌ای",
+    "resistance/seam_RSEW": "جوش مقاومتی درزی",
+    "resistance/projection": "جوش مقاومتی برجسته",
+    "resistance/upset_butt": "جوش مقاومتی سربه‌سر فشاری",
+    "resistance/flash_butt": "جوش مقاومتی جرقه‌ای سربه‌سر",
+    "solid_state/friction/rotary": "جوش اصطکاکی دورانی",
+    "solid_state/friction/linear": "جوش اصطکاکی خطی",
+    "solid_state/friction/stir_FSW": "جوش اصطکاکی اغتشاشی",
+    "solid_state/friction/stir_spot_FSSW": "جوش اصطکاکی اغتشاشی نقطه‌ای",
+    "solid_state/diffusion": "جوش نفوذی حالت جامد",
+    "solid_state/ultrasonic": "جوش فراصوتی",
+    "solid_state/cold_pressure": "جوش سرد فشاری",
+    "solid_state/forge": "جوش آهنگری",
+    "solid_state/explosion": "جوش انفجاری",
+    "solid_state/roll": "جوش غلتکی",
+    "hybrid/laser_arc": "جوش ترکیبی لیزر و قوس",
+    "unknown": "فرایند نامعلوم؛ از ظاهر عکس حدس قطعی نزنید"
+  },
+  "materials": {
+    "ferrous/carbon_and_low_alloy/carbon_steel/S235": "فولاد S235",
+    "ferrous/carbon_and_low_alloy/carbon_steel/S355": "فولاد S355؛ منبع D03",
+    "ferrous/carbon_and_low_alloy/carbon_steel/A36": "فولاد A36؛ مقاله P03",
+    "ferrous/carbon_and_low_alloy/carbon_steel/SS45": "SS45 طبق توصیف منبع P07؛ با استنلس اشتباه نشود",
+    "ferrous/carbon_and_low_alloy/carbon_steel/ST37": "ST37؛ منبع HWD در سطح مجموعه",
+    "ferrous/carbon_and_low_alloy/carbon_steel/FE410": "FE410؛ منبع صوت‌وتصویر P12",
+    "ferrous/carbon_and_low_alloy/low_alloy/BSK46": "BSK46؛ منبع P12",
+    "ferrous/carbon_and_low_alloy/low_alloy/Hardox450": "فولاد مقاوم به سایش Hardox 450؛ HWD",
+    "ferrous/carbon_and_low_alloy/unknown_grade": "فولاد کربنی یا کم‌آلیاژ با گرید نامعلوم",
+    "ferrous/stainless/austenitic": "فولاد زنگ‌نزن آستنیتی، مثلاً 304/316",
+    "ferrous/stainless/ferritic": "فولاد زنگ‌نزن فریتی",
+    "ferrous/stainless/martensitic": "فولاد زنگ‌نزن مارتنزیتی",
+    "ferrous/stainless/duplex": "فولاد زنگ‌نزن دوپلکس",
+    "ferrous/stainless/precipitation_hardening": "فولاد زنگ‌نزن رسوب‌سخت‌شونده",
+    "ferrous/cast_iron": "چدن؛ رفتار جوشکاری متفاوت از فولاد",
+    "nonferrous/aluminum/1xxx": "آلومینیوم سری 1xxx؛ قابلیت جوش وابسته به آلیاژ و تمپر",
+    "nonferrous/aluminum/2xxx": "آلومینیوم سری 2xxx؛ قابلیت جوش وابسته به آلیاژ و تمپر",
+    "nonferrous/aluminum/3xxx": "آلومینیوم سری 3xxx؛ قابلیت جوش وابسته به آلیاژ و تمپر",
+    "nonferrous/aluminum/4xxx": "آلومینیوم سری 4xxx؛ قابلیت جوش وابسته به آلیاژ و تمپر",
+    "nonferrous/aluminum/5xxx": "آلومینیوم سری 5xxx؛ قابلیت جوش وابسته به آلیاژ و تمپر",
+    "nonferrous/aluminum/6xxx": "آلومینیوم سری 6xxx؛ قابلیت جوش وابسته به آلیاژ و تمپر",
+    "nonferrous/aluminum/7xxx": "آلومینیوم سری 7xxx؛ قابلیت جوش وابسته به آلیاژ و تمپر",
+    "nonferrous/aluminum/8xxx": "آلومینیوم سری 8xxx؛ قابلیت جوش وابسته به آلیاژ و تمپر",
+    "nonferrous/aluminum/unknown_grade": "آلومینیوم سری unknown_grade؛ قابلیت جوش وابسته به آلیاژ و تمپر",
+    "nonferrous/nickel_alloys": "نیکل و آلیاژهای آن",
+    "nonferrous/titanium_alloys": "تیتانیوم و آلیاژهای آن",
+    "nonferrous/copper_alloys": "مس، برنج، برنز و دیگر آلیاژهای مس",
+    "nonferrous/magnesium_alloys": "منیزیم و آلیاژهای آن",
+    "nonferrous/refractory_metals": "فلزات دیرگداز؛ نیازمند طبقه‌بندی تخصصی در توسعه بعدی",
+    "nonferrous/other_metals": "فلزات دیگر؛ تا تعیین دقیق جدا نگه داشته شوند",
+    "dissimilar_metals/unknown_pair": "جوش دو جنس متفاوت؛ جنس دو طرف جدا ثبت شود",
+    "unknown_material": "جنس فلز نامعلوم؛ مسیر عکس‌هایی که مدرک جنس ندارند",
+    "mixed_materials_unresolved": "مجموعه چندفلزی بدون شناسه جنس برای هر عکس"
+  },
+  "defects": {
+    "01_cracks/longitudinal_crack": {
+      "fa": "ترک طولی",
+      "observability": "surface_if_resolved"
+    },
+    "01_cracks/transverse_crack": {
+      "fa": "ترک عرضی",
+      "observability": "surface_if_resolved"
+    },
+    "01_cracks/crater_crack": {
+      "fa": "ترک چاله انتهایی",
+      "observability": "surface_if_resolved"
+    },
+    "01_cracks/branching_crack": {
+      "fa": "ترک منشعب",
+      "observability": "surface_if_resolved"
+    },
+    "01_cracks/microcrack": {
+      "fa": "ریزترک؛ معمولاً نیازمند بزرگنمایی/آزمون",
+      "observability": "not_reliably_RGB"
+    },
+    "02_cavities/surface_pore": {
+      "fa": "حفره گازی باز به سطح",
+      "observability": "surface"
+    },
+    "02_cavities/clustered_surface_porosity": {
+      "fa": "تخلخل سطحی خوشه‌ای",
+      "observability": "surface"
+    },
+    "02_cavities/linear_surface_porosity": {
+      "fa": "تخلخل سطحی خطی",
+      "observability": "surface"
+    },
+    "02_cavities/crater_pipe": {
+      "fa": "حفره انقباضی چاله انتهایی",
+      "observability": "surface_if_open"
+    },
+    "02_cavities/internal_porosity": {
+      "fa": "تخلخل داخلی",
+      "observability": "requires_NDT"
+    },
+    "03_solid_inclusions/visible_slag_inclusion": {
+      "fa": "آخال سرباره قابل رؤیت در سطح",
+      "observability": "surface_if_exposed"
+    },
+    "03_solid_inclusions/internal_slag_inclusion": {
+      "fa": "آخال سرباره داخلی",
+      "observability": "requires_NDT"
+    },
+    "03_solid_inclusions/tungsten_inclusion": {
+      "fa": "آخال تنگستن",
+      "observability": "usually_requires_NDT"
+    },
+    "03_solid_inclusions/oxide_inclusion": {
+      "fa": "آخال اکسیدی",
+      "observability": "often_requires_NDT"
+    },
+    "04_fusion_penetration/lack_of_fusion": {
+      "fa": "عدم ذوب یا اتصال کامل؛ نوع و محل باید مشخص شود",
+      "observability": "conditional_or_NDT"
+    },
+    "04_fusion_penetration/incomplete_root_penetration": {
+      "fa": "نفوذ ناقص ریشه؛ عکس رویه به‌تنهایی کافی نیست",
+      "observability": "root_view_or_NDT"
+    },
+    "05_shape_dimensions/undercut": {
+      "fa": "بریدگی کناره جوش",
+      "observability": "surface_depth_needs_scale_or_3D"
+    },
+    "05_shape_dimensions/overlap": {
+      "fa": "روی‌هم‌افتادگی فلز جوش در کناره",
+      "observability": "surface_or_profile"
+    },
+    "05_shape_dimensions/excessive_convexity": {
+      "fa": "تحدب بیش از حد",
+      "observability": "profile_or_3D"
+    },
+    "05_shape_dimensions/excess_weld_metal": {
+      "fa": "فلز جوش اضافی",
+      "observability": "profile_or_3D"
+    },
+    "05_shape_dimensions/underfill": {
+      "fa": "کم‌پرشدگی",
+      "observability": "profile_or_3D"
+    },
+    "05_shape_dimensions/root_concavity": {
+      "fa": "تقعر ریشه",
+      "observability": "root_view_or_3D"
+    },
+    "05_shape_dimensions/excessive_penetration": {
+      "fa": "نفوذ اضافی",
+      "observability": "root_view_or_3D"
+    },
+    "05_shape_dimensions/burn_through": {
+      "fa": "سوختگی و سوراخ‌شدگی",
+      "observability": "surface_if_visible"
+    },
+    "05_shape_dimensions/linear_misalignment": {
+      "fa": "ناهم‌راستایی خطی",
+      "observability": "geometry_with_context"
+    },
+    "05_shape_dimensions/angular_misalignment": {
+      "fa": "ناهم‌راستایی زاویه‌ای",
+      "observability": "geometry_with_context"
+    },
+    "05_shape_dimensions/irregular_bead_profile": {
+      "fa": "پروفیل نامنظم گرده",
+      "observability": "surface_and_profile"
+    },
+    "05_shape_dimensions/insufficient_fillet_size": {
+      "fa": "اندازه ناکافی جوش گوشه",
+      "observability": "requires_scale_and_design"
+    },
+    "05_shape_dimensions/skipped_weld": {
+      "fa": "بخش جوش‌نخورده در مسیر مورد انتظار",
+      "observability": "requires_design_context"
+    },
+    "05_shape_dimensions/crater_depression": {
+      "fa": "گودی چاله انتهایی",
+      "observability": "surface_or_3D"
+    },
+    "06_miscellaneous/spatter": {
+      "fa": "پاشش اطراف جوش",
+      "observability": "surface"
+    },
+    "06_miscellaneous/arc_strike": {
+      "fa": "اثر برخورد ناخواسته قوس",
+      "observability": "surface"
+    },
+    "06_miscellaneous/surface_damage": {
+      "fa": "آسیب سطحی، خراش یا سنگ‌زنی",
+      "observability": "surface"
+    },
+    "06_miscellaneous/oxidation_heat_tint": {
+      "fa": "اکسیدشدگی یا رنگ حرارتی؛ پذیرش وابسته به کاربرد",
+      "observability": "surface_color_conditional"
+    },
+    "07_reference/no_visible_target_defect": {
+      "fa": "بدون عیب هدفِ قابل مشاهده؛ به معنی تأیید سلامت داخلی نیست",
+      "observability": "surface_only"
+    },
+    "07_reference/no_target_annotations": {
+      "fa": "فایل منبع هیچ عیب هدفی برچسب نزده؛ سلامت تأیید نشده است",
+      "observability": "annotation_absence_only"
+    },
+    "07_reference/unassessable": {
+      "fa": "عکس غیرقابل ارزیابی، تار یا فاقد دید کافی",
+      "observability": "image_quality"
+    },
+    "08_source_specific/lohi_pore": {
+      "fa": "برچسب pore منبع LoHi؛ نگاشت قطعی به نوع ریزتر انجام نشده",
+      "observability": "source_label"
+    },
+    "08_source_specific/lohi_deposit": {
+      "fa": "برچسب deposit منبع LoHi؛ الزاماً مساوی spatter نیست",
+      "observability": "source_label"
+    },
+    "08_source_specific/lohi_discontinuity": {
+      "fa": "برچسب discontinuity منبع LoHi؛ الزاماً crack نیست",
+      "observability": "source_label"
+    },
+    "08_source_specific/lohi_stain": {
+      "fa": "برچسب stain منبع LoHi؛ الزاماً oxidation نیست",
+      "observability": "source_label"
+    },
+    "08_source_specific/source_good": {
+      "fa": "برچسب good منبع؛ حکم استاندارد صادر نمی‌شود",
+      "observability": "source_label"
+    },
+    "08_source_specific/source_lop": {
+      "fa": "برچسب Lop منبع؛ بدون تغییر نگهداری شود",
+      "observability": "source_label_conditional"
+    },
+    "08_source_specific/source_lof": {
+      "fa": "برچسب Lof منبع؛ بدون تغییر نگهداری شود",
+      "observability": "source_label_conditional"
+    },
+    "08_source_specific/broad_surface_defect": {
+      "fa": "گروه کلی surface در HWD؛ چند عیب متفاوت",
+      "observability": "coarse_label"
+    },
+    "08_source_specific/broad_structural_defect": {
+      "fa": "گروه کلی structural در HWD؛ اثبات عیب پنهان نیست",
+      "observability": "coarse_label"
+    },
+    "08_source_specific/broad_geometry_defect": {
+      "fa": "گروه کلی geometry در HWD",
+      "observability": "coarse_label"
+    },
+    "09_unmapped/segmentation_only": {
+      "fa": "ماسک جداسازی موجود است؛ معنای کلاس‌های عیب معلوم نیست",
+      "observability": "unmapped"
+    },
+    "09_unmapped/unknown_source_class": {
+      "fa": "کلاس منبع هنوز نگاشت نشده است",
+      "observability": "unmapped"
+    }
+  },
+  "joint_type": {
+    "butt": "لب‌به‌لب",
+    "lap": "روی‌هم",
+    "tee": "سپری",
+    "corner": "گوشه",
+    "edge": "لبه",
+    "unknown": "نامشخص"
+  },
+  "weld_form": [
+    "groove_butt",
+    "fillet",
+    "plug",
+    "slot",
+    "spot",
+    "seam",
+    "stud",
+    "surfacing",
+    "unknown"
+  ],
+  "movement_pattern": [
+    "stringer",
+    "weave_zigzag",
+    "weave_crescent",
+    "weave_circular",
+    "weave_triangle",
+    "other",
+    "unknown"
+  ],
+  "quality_status": [
+    "not_assessed",
+    "no_visible_target_defect",
+    "visible_imperfections",
+    "unassessable",
+    "accepted_by_named_standard_and_inspector",
+    "rejected_by_named_standard_and_inspector"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "P10",
+  "year": 2026,
+  "doi": "10.3390/ma19214534",
+  "title": "CAEFRER-YOLO11: An Adaptive Feature Refinement-Based Hybrid Model and Dataset for Weld Defect Detection",
+  "journal": "Materials",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763784/",
+  "pdf": [
+    "https://www.mdpi.com/10.3390/ma19214534/pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763784/pdf/materials-19-04534.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763784/pdf/materials-19-04534.pdf"
+  ],
+  "folder": "book\\P10_CAEFRER_YOLO11_An_Adaptive_Feature_Refinement_Based_Hybrid_Model_and_Dataset_for_Weld_Defect_Detecti",
+  "accessed": "2026-12-06",
+  "page_status": {
+    "status": "existing",
+    "path": "C:\\0Me\\AliMK\\book\\P10_CAEFRER_YOLO11_An_Adaptive_Feature_Refinement_Based_Hybrid_Model_and_Dataset_for_Weld_Defect_Detecti\\publisher_page.html",
+    "bytes": 290774
+  },
+  "pdf_attempts": [
+    {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://www.mdpi.com/10.3390/ma19214534/pdf"
+    },
+    {
+      "status": "unavailable",
+      "error": "Response is not PDF: text/html; charset=utf-8",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763784/pdf/materials-19-04534.pdf"
+    },
+    {
+      "status": "unavailable",
+      "error": "Response is not PDF: text/html; charset=utf-8",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763784/pdf/materials-19-04534.pdf"
+    }
+  ],
+  "metadata_status": "existing",
+  "read_status": "selected full-text methods/results/limitations reviewed",
+  "quartile_status": "unverified; do not infer Q1 from impact factor",
+  "pdf_downloaded": true,
+  "quartile": {
+    "system": "JCR JIF quartile",
+    "data_year": 2024,
+    "release": "June 2025",
+    "category": "METALLURGY & METALLURGICAL ENGINEERING",
+    "value": "Q2",
+    "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+    "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+  },
+  "page_count": 22,
+  "sha256": "1742d48ef14aad449f95a84bfaf8f7653f5077319399409d4c3bcb75e7fa7374",
+  "needs_access_action": false,
+  "downloaded_pdf_source_url": "https://mdpi-res.com/d_attachment/materials/materials-19-04534/article_deploy/materials-19-04534.pdf"
+}

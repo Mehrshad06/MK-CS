@@ -1,0 +1,33 @@
+{
+  "id": "P08",
+  "year": 2023,
+  "doi": "10.1016/j.engstruct.2023.116580",
+  "title": "Semi-supervised transfer learning-based automatic weld defect detection and visual inspection",
+  "journal": "Engineering Structures",
+  "url": "https://doi.org/10.1016/j.engstruct.2023.116580",
+  "pdf": [],
+  "folder": "book\\P08_Semi_supervised_transfer_learning_based_automatic_weld_defect_detection_and_visual_inspection",
+  "accessed": "2026-12-06",
+  "page_status": {
+    "status": "existing",
+    "path": "C:\\0Me\\AliMK\\book\\P08_Semi_supervised_transfer_learning_based_automatic_weld_defect_detection_and_visual_inspection\\publisher_page.html",
+    "bytes": 2708
+  },
+  "pdf_attempts": [],
+  "metadata_status": "existing",
+  "read_status": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+  "quartile_status": "unverified; do not infer Q1 from impact factor",
+  "pdf_downloaded": false,
+  "quartile": {
+    "system": "JCR JIF quartile",
+    "data_year": 2024,
+    "release": "June 2025",
+    "category": "ENGINEERING, CIVIL",
+    "value": "Q1",
+    "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+    "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+  },
+  "page_count": null,
+  "sha256": null,
+  "needs_access_action": true
+}

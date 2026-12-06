@@ -1,0 +1,13 @@
+P05 | Welding defect detection with image processing on a custom small dataset: A comparative study
+DOI: 10.1049/cim2.70005
+Journal: IET Collaborative Intelligent Manufacturing | publication year: 2024
+PDF locally present: True | read status: selected full-text methods/results/limitations reviewed
+JCR2024 JIF quartile: Q3; category: ENGINEERING, INDUSTRIAL. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Reviewed: recovered university-repository PDF; methods2.2-2.3, Fig1/Table2 (p4 visually checked), comparisons, availability, plus author repository.
+20 S355 T-fillet weld specimens, 50mm long, GMAW active gas / solid wire (MAG135). 288 images; images may contain multiple defects. YOLO normalized bounding-box TXT labels, with good as a source class.
+Seven source labels: Lop, Lof, Spatter, Convex, Gas, Good, Undercut. IDs must follow source YAML. CRITICAL: specimens were cut, polished and Nital-etched; Fig1 photographs a prepared cross-section. Keep this data separate from completed-weld surface RGB until per-image view verified. Good denotes straight/symmetrical seam and can coexist with other defects; never map to globally defect-free.
+Compared YOLOv5-v8 with transfer/two-stage training; repeated runs. Very few undercut objects in test; uncertainty and imbalance matter. Repository code GPL-3.0; dataset-specific licensing must be verified separately.
+Use: a material/process-specific pilot dataset and annotation example; group by original specimen before any new split.
+خلاصه: نزدیک به نیاز پروژه، ولی مجموعه کوچک و برچسب‌ها چندگانه‌اند.

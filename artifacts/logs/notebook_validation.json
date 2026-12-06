@@ -1,0 +1,32 @@
+[
+  {
+    "file": "00_scope_and_literature.ipynb",
+    "executed_cells": 3,
+    "errors": 0
+  },
+  {
+    "file": "01_inventory_and_data_quality.ipynb",
+    "executed_cells": 5,
+    "errors": 0
+  },
+  {
+    "file": "02_grouping_and_frozen_splits.ipynb",
+    "executed_cells": 4,
+    "errors": 0
+  },
+  {
+    "file": "03_exploratory_analysis.ipynb",
+    "executed_cells": 5,
+    "errors": 0
+  },
+  {
+    "file": "04_database_and_training_exports.ipynb",
+    "executed_cells": 4,
+    "errors": 0
+  },
+  {
+    "file": "05_experiment_design_and_real_evaluation.ipynb",
+    "executed_cells": 4,
+    "errors": 0
+  }
+]

@@ -1,0 +1,15 @@
+DATA CARD | WeldLab v2 | 2026-12-06
+Records: 10183; unique file hashes: 10162.
+Baseline originals: 3392; primary detection cohorts: SMAW(3 source classes) and LoHi(4 source classes).
+SMAW:448 originals/71 reconstructed photo groups.265 train,91 val,92 test images;43/14/14 groups.
+LoHi:2944 eligible originals.1746 train,574 val,624 test images;9/3/3 acquisition proxies.
+All6207 eligible images including offline augmentation have zero known group/exact-hash split overlap. Baseline excludes offline augmentation everywhere; optional augmentation export adds training-group images only.
+HWD:3510 inventory images/3490 distinct hashes/9831 archived boxes; coarse labels, per-image materials and frame/specimen provenance unresolved. Archive MD5, size and ZIP CRC verified. Source split exact-hash overlap groups: 8. Not an independent external test.
+Auxiliary D03:288 prepared cross-sections, S355 MAG; source IDs and file labels preserved, reuse scope pending. D02:100 images/100 masks, unknown mask semantics and reuse rights; one exact duplicate pair.
+Corrections: 728 subpixel clips;11 rejected boxes; all originals preserved. Empty target annotations and auxiliary samples remain in review_queue.csv, not erased.
+Licences: source-specific. SMAW CC BY4.0; LoHi author README permission with citation; HWD Zenodo CC BY4.0 with upstream provenance audit pending. No licence is inferred from repository publicity or citation requests.
+Unknown: verified physical specimen IDs, high/low camera pairing, universal metal/grade labels, calibrated depth, NDT/internal-integrity labels, a reviewed defect-free target cohort, and a validated quality percentage.
+Do not: use class-view folder copies as independent examples; merge source vocabularies by spelling similarity; turn source Good/empty annotations into a universal health label; tune on test; use pixels from published paper figures as independent data; infer metal grade from colour.
+Entry points: manifest.jsonl, images.csv, objects.csv, annotation_changes.jsonl, sources.json, release.json, review_queue.csv, near_duplicate_review.csv, weld_catalog.sqlite.
+Paths are relative to project root. Exported images may be hardlinks; do not modify their bytes in place.
+All image hashes were verified in image_integrity.json. Code and data lineage are recorded in FROZEN.json and requirements-lock.txt.

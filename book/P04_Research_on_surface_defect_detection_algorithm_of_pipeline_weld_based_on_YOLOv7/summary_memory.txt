@@ -1,0 +1,13 @@
+P04 | Research on surface defect detection algorithm of pipeline weld based on YOLOv7
+DOI: 10.1038/s41598-024-52451-3
+Journal: Scientific Reports | publication year: 2024
+PDF locally present: True | read status: selected full-text methods/results/limitations reviewed
+JCR2024 JIF quartile: Q1; category: MULTIDISCIPLINARY SCIENCES. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Reviewed: abstract, dataset/preprocessing, comparative experiments, conclusion, availability.
+Pipeline-weld surface detection using YOLOv7 plus Le-HorBlock, coordinate attention and SIoU. Reports 2000 weld images and mAP50 78.6%; reported improvement over original model is 15.9 percentage points, conditional on its experiment.
+Target examples include pores and weld depressions. Verify exact class vocabulary before merging with an ISO-derived label tree; pipeline imaging differs from flat-plate phone photographs.
+Availability: full paper downloaded; dataset explicitly not public, available from corresponding authors on reasonable request. No email was sent.
+Use: baseline comparison and feature-scale/attention ideas. Do not fabricate access to the 2000 images or treat paper figures as an independent training dataset.
+خلاصه: مقاله Q1 و متن کامل موجود؛ خود دیتاست عمومی نیست.

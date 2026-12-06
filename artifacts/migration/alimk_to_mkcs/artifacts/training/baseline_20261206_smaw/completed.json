@@ -1,0 +1,10 @@
+{
+  "cohort": "smaw",
+  "best": "C:\\0Me\\AliMK\\artifacts\\training\\baseline_20261206_smaw\\weights\\best.pt",
+  "best_sha256": "bfab7f86d49a59a0ab9302e8b2966bc9cbbe4996ac9cc887bee629413fe18cd5",
+  "last": "C:\\0Me\\AliMK\\artifacts\\training\\baseline_20261206_smaw\\weights\\last.pt",
+  "recovery": "C:\\0Me\\AliMK\\artifacts\\training\\baseline_20261206_smaw\\recovery\\resumable_last.pt",
+  "epochs_completed": 79,
+  "batch": 4,
+  "elapsed_seconds": 856.8
+}

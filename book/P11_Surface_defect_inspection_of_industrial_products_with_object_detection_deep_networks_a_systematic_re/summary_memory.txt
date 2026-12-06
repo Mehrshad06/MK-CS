@@ -1,0 +1,13 @@
+P11 | Surface defect inspection of industrial products with object detection deep networks: a systematic review
+DOI: 10.1007/s10462-024-10956-3
+Journal: Artificial Intelligence Review | publication year: 2024
+PDF locally present: True | read status: selected full-text methods/results/limitations reviewed
+JCR2024 JIF quartile: Q1; category: COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Reviewed: abstract, dataset/metric descriptions, section5 discussion, section6 conclusion/availability.
+2024 systematic review of industrial surface-defect detection, including one-stage, two-stage and unsupervised deep methods. This is broader than welding; strip-steel scratches/inclusions are not weld defects.
+Useful analysis: small objects, multiscale variation, limited samples, speed/accuracy/resource trade-offs and practical deployment. Does not provide a new weld-image dataset or validate a weld-quality percentage.
+Use: evaluation vocabulary and baseline design; compare models only on identical datasets, splits, annotation definitions and metric thresholds.
+Full PDF downloaded; licence stated CC BY-NC-ND4.0. Keep unchanged source article separate from any derived image training corpus.
+خلاصه: مرور Q1 مفید برای روش‌هاست؛ منبع تصاویر تخصصی جوش محسوب نمی‌شود.

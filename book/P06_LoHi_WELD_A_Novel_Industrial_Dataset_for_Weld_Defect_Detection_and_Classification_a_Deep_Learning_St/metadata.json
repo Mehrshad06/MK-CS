@@ -1,0 +1,41 @@
+{
+  "id": "P06",
+  "year": 2024,
+  "doi": "10.1109/ACCESS.2024.3407019",
+  "title": "LoHi-WELD: A Novel Industrial Dataset for Weld Defect Detection and Classification, a Deep Learning Study, and Future Perspectives",
+  "journal": "IEEE Access",
+  "url": "https://github.com/SylvioBlock/LoHi-Weld",
+  "pdf": [
+    "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10540490"
+  ],
+  "folder": "book\\P06_LoHi_WELD_A_Novel_Industrial_Dataset_for_Weld_Defect_Detection_and_Classification_a_Deep_Learning_St",
+  "accessed": "2026-12-06",
+  "page_status": {
+    "status": "existing",
+    "path": "C:\\0Me\\AliMK\\book\\P06_LoHi_WELD_A_Novel_Industrial_Dataset_for_Weld_Defect_Detection_and_Classification_a_Deep_Learning_St\\publisher_page.html",
+    "bytes": 272114
+  },
+  "pdf_attempts": [
+    {
+      "status": "unavailable",
+      "error": "HTTP Error 418: Unknown Code",
+      "url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10540490"
+    }
+  ],
+  "metadata_status": "existing",
+  "read_status": "abstract/metadata/repository or dataset card only; NOT full-text reviewed",
+  "quartile_status": "unverified; do not infer Q1 from impact factor",
+  "pdf_downloaded": false,
+  "quartile": {
+    "system": "JCR JIF quartile",
+    "data_year": 2024,
+    "release": "June 2025",
+    "category": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+    "value": "Q2",
+    "source": "https://uefiscdi.gov.ro/resource-865584-JCR_2024.iunie2025.pdf",
+    "verification": "exact ISSN/title rows in downloaded national research agency compilation; not a claim about 2026 ranking"
+  },
+  "page_count": null,
+  "sha256": null,
+  "needs_access_action": true
+}

@@ -1,0 +1,8 @@
+path: C:\0Me\AliMK\data\exports\v1\smaw_originals
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: slag inclusion
+  1: spatter
+  2: undercut

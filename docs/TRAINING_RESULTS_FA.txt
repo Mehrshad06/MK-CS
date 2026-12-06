@@ -1,0 +1,42 @@
+گزارش baseline واقعی — YOLO11n / seed=42
+============================================================
+آموزش و ارزیابی از نوت‌بوک‌های 06 و 07 اجرا شده‌اند.
+محیط CUDA: .venv-train؛ نسخه‌ها در requirements-training-lock.txt.
+تست بازیابی: توقف عمدی پس از epoch اول و ادامه با optimizer از epoch دوم موفق بوده است.
+train برای گرادیان؛ validation برای best.pt / early stopping و confidence؛ test پس از قفل انتخاب‌ها.
+بازاجرای نوت‌بوک از checkpoint ادامه می‌دهد یا نتیجهٔ ذخیره‌شده را بازمی‌خواند.
+
+cohort split  AP50_95     AP50     AP75  AP_small  AP_medium  AP_large      AR1     AR10    AR100  AR_small  AR_medium  AR_large
+  smaw train 0.539266 0.763378 0.646773  0.060758   0.491496  0.616663 0.441474 0.699911 0.735392  0.203788   0.713806  0.781779
+  smaw   val 0.277510 0.475792 0.313878  0.038614   0.241624  0.330389 0.223614 0.438264 0.520912  0.037500   0.509967  0.563175
+  smaw  test 0.294134 0.581762 0.256791  0.006250   0.329664  0.304338 0.269412 0.502255 0.572083  0.100000   0.572321  0.573714
+  lohi train 0.319863 0.678475 0.250370  0.297848   0.418176  0.697156 0.162937 0.426270 0.488445  0.465765   0.596957  0.759825
+  lohi   val 0.222678 0.557795 0.118335  0.224316   0.151609       NaN 0.125843 0.342165 0.409728  0.411776   0.284000       NaN
+  lohi  test 0.240578 0.577401 0.144635  0.225911   0.362359  0.573481 0.137627 0.362511 0.440169  0.423789   0.544589  0.663542
+
+LoHi — تفکیک توصیفی بر اساس وضوح منبع:
+resolution  images  groups  categories_present  AP50_95     AP50
+      high     271       1                   4 0.227401 0.546821
+       low     353       2                   4 0.244422 0.591254
+توزیع کلاس و بلوک ثبت در این دو گروه متفاوت است؛ این مقایسه اثر علّی دوربین را نشان نمی‌دهد.
+
+smaw: epochs=79; batch=4
+وزن منتخب: C:\0Me\MK-CS\artifacts\training\baseline_20261206_smaw\weights\best.pt
+بازیابی: C:\0Me\MK-CS\artifacts\training\baseline_20261206_smaw\recovery\resumable_last.pt
+پایش انتهای epoch: {"maximum_epoch_end_temperature_C": 60, "minimum_epoch_end_free_MiB": 4075, "maximum_epoch_end_reserved_MiB": 840}
+
+lohi: epochs=70; batch=4
+وزن منتخب: C:\0Me\MK-CS\artifacts\training\baseline_20261206_lohi\weights\best.pt
+بازیابی: C:\0Me\MK-CS\artifacts\training\baseline_20261206_lohi\recovery\resumable_last.pt
+پایش انتهای epoch: {"maximum_epoch_end_temperature_C": 61, "minimum_epoch_end_free_MiB": 4442, "maximum_epoch_end_reserved_MiB": 720}
+
+معنی نتایج و محدودیت:
+AP تشخیص کادر عیب را می‌سنجد؛ accuracy یا درصد خوب‌بودن جوش نیست.
+فاصله train و validation/test نشانهٔ تعمیم است؛ عدم حفظ‌کردن داده‌ها قابل تضمین نیست.
+داده‌ها positive-only هستند؛ نرخ هشدار کاذب روی جوش سالم صنعتی هنوز معلوم نیست.
+گروه‌های SMAW عکس مبدأ و LoHi بلوک ثبت‌اند؛ جدایی قطعهٔ فیزیکی در همهٔ منابع اثبات نشده است.
+این اجرای یک seed است. برای ادعای پژوهشی قوی، چند seed، دادهٔ مستقل و قطعات شناسه‌دار لازم‌اند.
+اعداد مقاله‌ها با split جدید و این پروتکل لزوماً قابل مقایسهٔ مستقیم نیستند.
+برای ادامهٔ انتخاب مدل از validation یا cross-validation گروهی استفاده شود؛ test جاری برای تنظیم مجدد نیست.
+برای استفادهٔ جدید سلول پایانی 07 و predict_weld را ببینید؛ دامنه smaw یا lohi باید مشخص باشد.
+همهٔ جزئیات checkpoint، تنظیمات، SHA256، منابع، لاگ و CSV واقعی در artifacts هستند.

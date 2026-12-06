@@ -1,0 +1,13 @@
+P09 | DEIM-SFA: A Multi-Module Enhanced Model for Accurate Detection of Weld Surface Defects
+DOI: 10.3390/s25206314
+Journal: Sensors | publication year: 2025
+PDF locally present: True | read status: selected full-text methods/results/limitations reviewed
+JCR2024 JIF quartile: Q2; category: INSTRUMENTS & INSTRUMENTATION. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Reviewed: full-text3.1 dataset,3.5 ablation,3.6 comparison, conclusions and availability.
+DEIM-SFA adds SPD-Conv, FTPN and EMA. Self-built2733-image collection combining public sources; six labels mix defect categories (crack, porosity, spatter, discontinuity) with good/bad welding. Train/validation8:2; no independent external test demonstrated by that split.
+Reported ablation Table3: mAP50 84.6%, mAP50:95 58.5%, recall about79.8%; +3.9/+3.7 percentage points vs baseline. Hyperparameter/epoch differences and lack of independent field evaluation limit comparisons.
+Dataset not publicly downloadable; corresponding-author request. Different meanings of Good/Bad across sources must not become a universal acceptance criterion.
+Use: multiscale architecture ideas, label-ontology caution and dataset-provenance audit.
+خلاصه: بهبود مدل گزارش شده، اما داده ترکیبی و ارزیابی محدود مانع تعمیم مستقیم است.

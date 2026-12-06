@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-06",
+  "total_canonical_image_records": 6673,
+  "unique_sha256_images": 6672,
+  "dataset_counts": {
+    "D02_EngineeringStructures256": 100,
+    "D04_LoHiWELD": 3022,
+    "D03_SmallMAG": 288,
+    "D05_SMAW_SS45": 3263
+  },
+  "label_image_counts": {
+    "09_unmapped/segmentation_only": 100,
+    "08_source_specific/lohi_deposit": 1538,
+    "08_source_specific/lohi_discontinuity": 2861,
+    "08_source_specific/lohi_stain": 2117,
+    "08_source_specific/lohi_pore": 744,
+    "07_reference/no_target_annotations": 77,
+    "06_miscellaneous/spatter": 2374,
+    "08_source_specific/source_lof": 101,
+    "08_source_specific/source_lop": 159,
+    "05_shape_dimensions/excessive_convexity": 126,
+    "02_cavities/surface_pore": 31,
+    "08_source_specific/source_good": 85,
+    "05_shape_dimensions/undercut": 813,
+    "03_solid_inclusions/visible_slag_inclusion": 636
+  },
+  "missing_files": [],
+  "annotation_boxes_out_of_bounds": 726,
+  "exact_duplicate_groups": [
+    [
+      "D02_EngineeringStructures256_256px_25",
+      "D02_EngineeringStructures256_256px_79"
+    ]
+  ],
+  "mask_pairs": 100,
+  "training_ready_images": 0,
+  "all_coverage_complete": false,
+  "notes": [
+    "No universal all-metal dataset is claimed. Empty taxonomy folders are coverage gaps.",
+    "Byte-unique images may be augmented tiles of the same original photograph.",
+    "No random training split or quality percentage created.",
+    "Source labels are retained; class folder hardlinks are convenience views and must not be counted as independent samples."
+  ],
+  "bounds_issue_severity": {
+    "requires_manual_review": 1,
+    "subpixel_boundary_below_0.5px": 725
+  },
+  "SMAW_exact_hash_leakage_counts_by_source_fold": {
+    "1": 102,
+    "2": 133,
+    "3": 127,
+    "4": 132,
+    "5": 118
+  },
+  "SMAW_annotation_variant_groups": 0
+}

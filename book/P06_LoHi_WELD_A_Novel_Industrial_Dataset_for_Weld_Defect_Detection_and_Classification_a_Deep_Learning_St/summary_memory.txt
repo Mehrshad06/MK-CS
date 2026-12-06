@@ -1,0 +1,13 @@
+P06 | LoHi-WELD: A Novel Industrial Dataset for Weld Defect Detection and Classification, a Deep Learning Study, and Future Perspectives
+DOI: 10.1109/ACCESS.2024.3407019
+Journal: IEEE Access | publication year: 2024
+PDF locally present: False | read status: abstract/metadata/repository or dataset card only; NOT full-text reviewed
+JCR2024 JIF quartile: Q2; category: ENGINEERING, ELECTRICAL & ELECTRONIC. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Reviewed: publisher abstract and original author README; full journal PDF inaccessible in this session.
+LoHi-WELD: 3022 industrial robotic MAG weld-bead images, low/high camera subsets. Source vocabulary: pore, deposit, discontinuity, stain; bead annotations may also be present. Keep these labels source-specific: deposit is not automatically spatter, discontinuity is not automatically crack.
+README reports up to .69 fine-grained and .77 coarse mAP under its experimental settings; metric threshold/protocol needs full-paper verification before comparison.
+Author README allows research/noncommercial/commercial use with attribution. Preserve original statement; do not infer each image's metal grade from process or colour. Split files/folds may repeat image references, so count unique images independently.
+Use: realistic industrial variation and resolution effects; preserve camera domain and folds. High/low subsets should not be assumed aligned pairs.
+خلاصه: دیتاست صنعتی مهم با چهار برچسب خاص خودش؛ متن مقاله هنوز کامل دریافت نشده است.

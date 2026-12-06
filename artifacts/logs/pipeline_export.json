@@ -1,0 +1,31 @@
+{
+  "exports": [
+    {
+      "cohort": "lohi",
+      "variant": "originals",
+      "release": "v2",
+      "manifest_sha256": "d8f27c6f8f40351ff6e305a15bda1133c9c0ee510247d83beccfe7454ebfc9d9",
+      "source_manifest": "data/curated/v2/manifest.jsonl",
+      "classes": [
+        "pore",
+        "deposit",
+        "discontinuity",
+        "stain"
+      ],
+      "images": 2944,
+      "split_counts": {
+        "train": 1746,
+        "test": 624,
+        "val": 574
+      },
+      "group_counts": {
+        "train": 9,
+        "val": 3,
+        "test": 3
+      },
+      "storage": "hardlinks where supported; do not edit exported/source image files",
+      "data_yaml": "data/exports/v2/lohi_originals/dataset.yaml",
+      "negative_images": "none verified; positive-only benchmark; false-positive deployment behavior requires a future reviewed negative cohort"
+    }
+  ]
+}

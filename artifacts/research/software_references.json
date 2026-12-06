@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://docs.ultralytics.com/models/yolo26/",
+    "used_for": "Verify supported yolo26n/s pretrained detector names; COCO figures are not weld performance",
+    "accessed": "2026-12-06"
+  },
+  {
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "used_for": "Grouped split principles; our custom multi-label group-balancing objective is documented",
+    "accessed": "2026-12-06"
+  },
+  {
+    "url": "https://docs.ultralytics.com/modes/train/",
+    "used_for": "Train API, seed/deterministic settings and output contracts; verify installed-version compatibility before training",
+    "accessed": "2026-12-06"
+  }
+]

@@ -1,0 +1,13 @@
+dataset,split,baseline_subset,images,groups
+D02_EngineeringStructures256,excluded,False,100,99
+D03_SmallMAG,excluded,False,288,288
+D04_LoHiWELD,excluded,False,78,7
+D04_LoHiWELD,test,True,624,3
+D04_LoHiWELD,train,True,1746,9
+D04_LoHiWELD,val,True,574,3
+D05_SMAW_SS45,test,False,582,13
+D05_SMAW_SS45,test,True,92,14
+D05_SMAW_SS45,train,False,1651,43
+D05_SMAW_SS45,train,True,265,43
+D05_SMAW_SS45,val,False,582,14
+D05_SMAW_SS45,val,True,91,14

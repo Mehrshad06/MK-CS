@@ -1,0 +1,13 @@
+P03 | Application of convolutional neural networks for surface discontinuities detection in shielded metal arc welding process
+DOI: 10.3389/frobt.2025.1632417
+Journal: Frontiers in Robotics and AI | publication year: 2025
+PDF locally present: True | read status: selected full-text methods/results/limitations reviewed
+JCR2024 JIF quartile: Q2; category: ROBOTICS. Do not assert current-year Q1.
+Accessed: 2026-12-06
+
+Reviewed full-text sections: methods 2.1-2.11, results 3.1-3.4, discussion/conclusions and availability; PDF p9 visually checked.
+A36 steel, 150 plates / 300 individual SMAW beads; original images augmented to 3000. Controlled macro-camera/lightbox. YOLOv7-p5; grouped split by source image: 209/61/30 bead groups, 70/20/10 approximately.
+Critical: abstract/validation precision 97%, mAP50 94% are NOT independent-test scores. Section 3.3.1/Table6: test mAP50 24%, mAP50:95 13%, precision 45%, recall31%, macro-F1 37%. Conf=.20, NMS IoU=.45. Small/low-contrast defects remain difficult.
+Availability: author request, no public full dataset download found. Bead-on-plate differs from actual joint/root inspection. Text has electrode-code inconsistency (E6018 vs E7018); do not silently normalize experimental metadata.
+Use: source-level grouping, controlled imaging and a strong warning against headline-metric extrapolation.
+خلاصه: افت آزمون مستقل بسیار مهم‌تر از عدد چشمگیر چکیده است.

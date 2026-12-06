@@ -1,0 +1,38 @@
+[
+  {
+    "notebook": "notebooks/00_scope_and_literature.ipynb",
+    "executed": true,
+    "code_cells": 3,
+    "error_outputs": 0
+  },
+  {
+    "notebook": "notebooks/01_inventory_and_data_quality.ipynb",
+    "executed": true,
+    "code_cells": 5,
+    "error_outputs": 0
+  },
+  {
+    "notebook": "notebooks/02_grouping_and_frozen_splits.ipynb",
+    "executed": true,
+    "code_cells": 4,
+    "error_outputs": 0
+  },
+  {
+    "notebook": "notebooks/03_exploratory_analysis.ipynb",
+    "executed": true,
+    "code_cells": 5,
+    "error_outputs": 0
+  },
+  {
+    "notebook": "notebooks/04_database_and_training_exports.ipynb",
+    "executed": true,
+    "code_cells": 4,
+    "error_outputs": 0
+  },
+  {
+    "notebook": "notebooks/05_experiment_design_and_real_evaluation.ipynb",
+    "executed": true,
+    "code_cells": 4,
+    "error_outputs": 0
+  }
+]
